@@ -1,0 +1,5210 @@
+[
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "easy",
+  "q": "In which year did Kenya gain independence?",
+  "a": "1963",
+  "w": [
+   "1960",
+   "1957",
+   "1970"
+  ],
+  "fact": "Kenya became independent on 12 December 1963.",
+  "id": "q1"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "easy",
+  "q": "Who was Kenya's first president?",
+  "a": "Jomo Kenyatta",
+  "w": [
+   "Daniel arap Moi",
+   "Mwai Kibaki",
+   "Tom Mboya"
+  ],
+  "fact": "Kenyatta served from 1964 until his death in 1978.",
+  "id": "q2"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "easy",
+  "q": "Which holiday on 1 June marks Kenya's internal self-rule?",
+  "a": "Madaraka Day",
+  "w": [
+   "Jamhuri Day",
+   "Mashujaa Day",
+   "Labour Day"
+  ],
+  "fact": "Madaraka means \"responsibility\" and honours 1 June 1963.",
+  "id": "q3"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "easy",
+  "q": "Mashujaa Day is celebrated on which date?",
+  "a": "20 October",
+  "w": [
+   "12 December",
+   "1 June",
+   "27 August"
+  ],
+  "fact": "It was formerly called Kenyatta Day.",
+  "id": "q4"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Which uprising fought British colonial rule in Kenya in the 1950s?",
+  "a": "Mau Mau",
+  "w": [
+   "Harambee",
+   "Nyayo",
+   "Jubilee"
+  ],
+  "fact": "The Mau Mau uprising ran from 1952 to 1960.",
+  "id": "q5"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Which Kenyan woman won the Nobel Peace Prize in 2004?",
+  "a": "Wangari Maathai",
+  "w": [
+   "Lupita Nyong'o",
+   "Grace Ogot",
+   "Charity Ngilu"
+  ],
+  "fact": "She founded the Green Belt Movement and planted millions of trees.",
+  "id": "q6"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "medium",
+  "q": "In which year was Kenya's current Constitution promulgated?",
+  "a": "2010",
+  "w": [
+   "2002",
+   "2013",
+   "2007"
+  ],
+  "fact": "It was signed at Uhuru Park on 27 August 2010.",
+  "id": "q7"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "medium",
+  "q": "The independence constitution talks were held in which city?",
+  "a": "London",
+  "w": [
+   "Nairobi",
+   "Paris",
+   "Addis Ababa"
+  ],
+  "fact": "The Lancaster House conferences took place in 1960 and 1962.",
+  "id": "q8"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Which minister was shot dead on Moi Avenue, Nairobi in July 1969?",
+  "a": "Tom Mboya",
+  "w": [
+   "Pio Gama Pinto",
+   "J.M. Kariuki",
+   "Robert Ouko"
+  ],
+  "fact": "Mboya was a leading independence-era politician.",
+  "id": "q9"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "hard",
+  "q": "In which year did the failed coup attempt against President Moi take place?",
+  "a": "1982",
+  "w": [
+   "1978",
+   "1992",
+   "1969"
+  ],
+  "fact": "Air force soldiers staged it on 1 August 1982.",
+  "id": "q10"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Who was Kenya's Prime Minister at independence in 1963?",
+  "a": "Jomo Kenyatta",
+  "w": [
+   "Oginga Odinga",
+   "Tom Mboya",
+   "Daniel arap Moi"
+  ],
+  "fact": "Kenya became a republic in 1964 and Kenyatta became president.",
+  "id": "q11"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "easy",
+  "q": "What is the capital city of Kenya?",
+  "a": "Nairobi",
+  "w": [
+   "Mombasa",
+   "Kisumu",
+   "Nakuru"
+  ],
+  "fact": "Nairobi's name comes from a Maasai phrase for \"cool water\".",
+  "id": "q12"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "easy",
+  "q": "Which is Kenya's highest mountain?",
+  "a": "Mount Kenya",
+  "w": [
+   "Mount Elgon",
+   "Mount Longonot",
+   "Kilimanjaro"
+  ],
+  "fact": "At 5,199 m it is the second highest mountain in Africa.",
+  "id": "q13"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "easy",
+  "q": "Which ocean borders Kenya's coast?",
+  "a": "Indian Ocean",
+  "w": [
+   "Atlantic Ocean",
+   "Pacific Ocean",
+   "Arctic Ocean"
+  ],
+  "fact": "Mombasa is the main port on that coast.",
+  "id": "q14"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "medium",
+  "q": "Which Kenyan lake is the world's largest permanent desert lake?",
+  "a": "Lake Turkana",
+  "w": [
+   "Lake Naivasha",
+   "Lake Nakuru",
+   "Lake Baringo"
+  ],
+  "fact": "It is nicknamed the Jade Sea for its colour.",
+  "id": "q15"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "medium",
+  "q": "Which park is famous for the Great Wildebeest Migration in Kenya?",
+  "a": "Maasai Mara",
+  "w": [
+   "Tsavo East",
+   "Amboseli",
+   "Nairobi National Park"
+  ],
+  "fact": "Herds cross the Mara River from Tanzania's Serengeti.",
+  "id": "q16"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "medium",
+  "q": "The equator passes near which Kenyan town?",
+  "a": "Nanyuki",
+  "w": [
+   "Eldoret",
+   "Kisii",
+   "Voi"
+  ],
+  "fact": "Nanyuki sits almost exactly on the equator.",
+  "id": "q17"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "medium",
+  "q": "Which island town on the Kenyan coast is a UNESCO World Heritage site?",
+  "a": "Lamu",
+  "w": [
+   "Malindi",
+   "Kilifi",
+   "Watamu"
+  ],
+  "fact": "Lamu Old Town is one of the oldest Swahili settlements.",
+  "id": "q18"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "Which is Kenya's largest county by area?",
+  "a": "Turkana",
+  "w": [
+   "Marsabit",
+   "Wajir",
+   "Mandera"
+  ],
+  "fact": "Turkana covers about 68,000 square kilometres.",
+  "id": "q19"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "Which Kenyan city is Kenya's second largest?",
+  "a": "Mombasa",
+  "w": [
+   "Kisumu",
+   "Nakuru",
+   "Eldoret"
+  ],
+  "fact": "Mombasa is also the country's oldest major city.",
+  "id": "q20"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "easy",
+  "q": "How many counties does Kenya have?",
+  "a": "47",
+  "w": [
+   "42",
+   "8",
+   "50"
+  ],
+  "fact": "The 47 counties were created by the 2010 Constitution.",
+  "id": "q21"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "easy",
+  "q": "Who was sworn in as Kenya's 5th president in 2022?",
+  "a": "William Ruto",
+  "w": [
+   "Raila Odinga",
+   "Uhuru Kenyatta",
+   "Musalia Mudavadi"
+  ],
+  "fact": "He was sworn in on 13 September 2022.",
+  "id": "q22"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "easy",
+  "q": "What is Kenya's national motto?",
+  "a": "Harambee",
+  "w": [
+   "Uhuru",
+   "Umoja",
+   "Nyayo"
+  ],
+  "fact": "Harambee means \"all pull together\".",
+  "id": "q23"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "medium",
+  "q": "What are the two houses of Kenya's Parliament?",
+  "a": "National Assembly and Senate",
+  "w": [
+   "House of Lords and Commons",
+   "Senate and Congress",
+   "Majlis and Council"
+  ],
+  "fact": "Senators represent counties.",
+  "id": "q24"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "medium",
+  "q": "Who is the elected head of a Kenyan county government?",
+  "a": "Governor",
+  "w": [
+   "Senator",
+   "MCA",
+   "Chief"
+  ],
+  "fact": "Governors serve five-year terms.",
+  "id": "q25"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "medium",
+  "q": "Which colour on the Kenyan flag stands for the people?",
+  "a": "Black",
+  "w": [
+   "Red",
+   "Green",
+   "Yellow"
+  ],
+  "fact": "Red is for blood, green for land, white for peace.",
+  "id": "q26"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "hard",
+  "q": "In which year was the first multiparty election held after the one-party era?",
+  "a": "1992",
+  "w": [
+   "1997",
+   "2002",
+   "1988"
+  ],
+  "fact": "The law banning other parties was repealed in December 1991.",
+  "id": "q27"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Politics",
+  "diff": "hard",
+  "q": "Who was Kenya's third president?",
+  "a": "Mwai Kibaki",
+  "w": [
+   "Uhuru Kenyatta",
+   "Daniel arap Moi",
+   "William Ruto"
+  ],
+  "fact": "Kibaki served from 2002 to 2013.",
+  "id": "q28"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "easy",
+  "q": "In Sheng, what does \"mulla\" mean?",
+  "a": "Money",
+  "w": [
+   "Food",
+   "Friend",
+   "Car"
+  ],
+  "fact": "\"Mulla\" is also the name of a Kenyan music group, Camp Mulla.",
+  "id": "q29"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "easy",
+  "q": "In Sheng, what is a \"mathree\"?",
+  "a": "A public minibus",
+  "w": [
+   "A phone",
+   "A house",
+   "A police officer"
+  ],
+  "fact": "Matatus are Nairobi's famous colourful minibuses.",
+  "id": "q30"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "easy",
+  "q": "\"Niaje\" is a Sheng greeting meaning what?",
+  "a": "How are you",
+  "w": [
+   "Goodbye",
+   "Thank you",
+   "I am hungry"
+  ],
+  "fact": "A common reply is \"Poa\".",
+  "id": "q31"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "easy",
+  "q": "What is \"maji\" in Swahili?",
+  "a": "Water",
+  "w": [
+   "Fire",
+   "Bread",
+   "Meat"
+  ],
+  "fact": "Maji also appears in \"Maji ya Chai\".",
+  "id": "q32"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "easy",
+  "q": "What does \"Karibu\" mean in Swahili?",
+  "a": "Welcome",
+  "w": [
+   "Goodbye",
+   "Sorry",
+   "Please"
+  ],
+  "fact": "It is the first word many visitors learn.",
+  "id": "q33"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "medium",
+  "q": "In Sheng, what is a \"mbogi\"?",
+  "a": "A group of friends",
+  "w": [
+   "A vegetable seller",
+   "A motorbike",
+   "A party"
+  ],
+  "fact": "The word comes from the Swahili for vegetables.",
+  "id": "q34"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "medium",
+  "q": "In Sheng, what does \"dem\" mean?",
+  "a": "Girl",
+  "w": [
+   "Boy",
+   "Father",
+   "Teacher"
+  ],
+  "fact": "\"Buda\" is Sheng for father.",
+  "id": "q35"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "medium",
+  "q": "What does \"Asante sana\" mean?",
+  "a": "Thank you very much",
+  "w": [
+   "Good morning",
+   "See you later",
+   "You are welcome"
+  ],
+  "fact": "\"Sana\" means \"very\".",
+  "id": "q36"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "hard",
+  "q": "What is \"nane\" in Swahili numbers?",
+  "a": "Eight",
+  "w": [
+   "Nine",
+   "Six",
+   "Four"
+  ],
+  "fact": "\"Tisa\" is nine.",
+  "id": "q37"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sheng & Language",
+  "diff": "hard",
+  "q": "What does \"kesho\" mean in Swahili?",
+  "a": "Tomorrow",
+  "w": [
+   "Yesterday",
+   "Today",
+   "Now"
+  ],
+  "fact": "\"Jana\" is yesterday.",
+  "id": "q38"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "easy",
+  "q": "Which maize and beans dish is a Kenyan staple?",
+  "a": "Githeri",
+  "w": [
+   "Jollof",
+   "Fufu",
+   "Injera"
+  ],
+  "fact": "Githeri is often cooked with potatoes and carrots.",
+  "id": "q39"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "easy",
+  "q": "What is Kenya's stiff maize-flour staple called?",
+  "a": "Ugali",
+  "w": [
+   "Chapati",
+   "Mandazi",
+   "Pilau"
+  ],
+  "fact": "Ugali is eaten with sukuma wiki or meat.",
+  "id": "q40"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "easy",
+  "q": "What does \"nyama choma\" mean?",
+  "a": "Roasted meat",
+  "w": [
+   "Fried fish",
+   "Boiled eggs",
+   "Stewed beans"
+  ],
+  "fact": "It is a social meal enjoyed across Kenya.",
+  "id": "q41"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "medium",
+  "q": "Mukimo is a mash of potatoes, greens and what?",
+  "a": "Maize",
+  "w": [
+   "Rice",
+   "Cassava",
+   "Millet"
+  ],
+  "fact": "It is a Central Kenya favourite.",
+  "id": "q42"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "medium",
+  "q": "Which fried sweet dough snack is flavoured with cardamom?",
+  "a": "Mandazi",
+  "w": [
+   "Samosa",
+   "Bhajia",
+   "Kaimati"
+  ],
+  "fact": "Mandazi is a classic tea-time snack.",
+  "id": "q43"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "medium",
+  "q": "Which spiced rice dish is popular on the Kenyan coast?",
+  "a": "Pilau",
+  "w": [
+   "Githeri",
+   "Matoke",
+   "Ugali"
+  ],
+  "fact": "Pilau gets its aroma from pilau masala.",
+  "id": "q44"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "hard",
+  "q": "What does \"sukuma wiki\" literally mean?",
+  "a": "Stretch the week",
+  "w": [
+   "Push the day",
+   "Green leaf",
+   "Hungry man"
+  ],
+  "fact": "The cheap collard greens help stretch a weekly budget.",
+  "id": "q45"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Food",
+  "diff": "hard",
+  "q": "Which Lake Victoria fish is commonly served fried with ugali?",
+  "a": "Tilapia",
+  "w": [
+   "Salmon",
+   "Cod",
+   "Haddock"
+  ],
+  "fact": "Kisumu's fish stalls are famous for it.",
+  "id": "q46"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "easy",
+  "q": "Which Kenyan band sang \"Melanin\"?",
+  "a": "Sauti Sol",
+  "w": [
+   "Camp Mulla",
+   "Elani",
+   "Just a Band"
+  ],
+  "fact": "Sauti Sol is a four-member group from Nairobi.",
+  "id": "q47"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "easy",
+  "q": "How many members does Sauti Sol have?",
+  "a": "4",
+  "w": [
+   "3",
+   "5",
+   "6"
+  ],
+  "fact": "The members are Bien, Chimano, Savara and Polycarp.",
+  "id": "q48"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Jua Cali is a pioneer of which Kenyan genre?",
+  "a": "Genge",
+  "w": [
+   "Benga",
+   "Taarab",
+   "Mugithi"
+  ],
+  "fact": "Genge blends Sheng rap with local rhythms.",
+  "id": "q49"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Who is the rapper behind the hit \"Teargas\"?",
+  "a": "Khaligraph Jones",
+  "w": [
+   "Octopizzo",
+   "Nyashinski",
+   "Rekless"
+  ],
+  "fact": "Khaligraph is nicknamed the OG.",
+  "id": "q50"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Nyashinski was once part of which group?",
+  "a": "Kleptomaniax",
+  "w": [
+   "Sauti Sol",
+   "Camp Mulla",
+   "Just a Band"
+  ],
+  "fact": "He later returned with the album \"Malaika\".",
+  "id": "q51"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Which band was led by Benga legend D.O. Misiani?",
+  "a": "Shirati Jazz",
+  "w": [
+   "Les Wanyika",
+   "Orchestra Virunga",
+   "Super Mazembe"
+  ],
+  "fact": "Misiani is called the king of Benga.",
+  "id": "q52"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "hard",
+  "q": "Who is widely credited with the song \"Malaika\" in Kenya?",
+  "a": "Fadhili William",
+  "w": [
+   "Daudi Kabaka",
+   "John Nzenze",
+   "Joseph Kamaru"
+  ],
+  "fact": "Miriam Makeba and Boney M later made it famous worldwide.",
+  "id": "q53"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Music",
+  "diff": "hard",
+  "q": "Gengetone is best described as?",
+  "a": "Sheng hip-hop with dancehall beats",
+  "w": [
+   "Slow coastal acoustic music",
+   "Guitar-driven benga",
+   "Choral gospel"
+  ],
+  "fact": "It rose in the late 2010s from Nairobi estates.",
+  "id": "q54"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "easy",
+  "q": "Which Kenyan marathoner ran under two hours in Vienna in 2019?",
+  "a": "Eliud Kipchoge",
+  "w": [
+   "David Rudisha",
+   "Geoffrey Kamworor",
+   "Wilson Kipsang"
+  ],
+  "fact": "It was not an official record because of pacers.",
+  "id": "q55"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "easy",
+  "q": "David Rudisha is a world record holder in which event?",
+  "a": "800m",
+  "w": [
+   "100m",
+   "Marathon",
+   "High jump"
+  ],
+  "fact": "He set the 800m record at London 2012.",
+  "id": "q56"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "easy",
+  "q": "Kenya's national football team is nicknamed?",
+  "a": "Harambee Stars",
+  "w": [
+   "Black Stars",
+   "Super Eagles",
+   "Indomitable Lions"
+  ],
+  "fact": "Their home ground is Nyayo or Kasarani.",
+  "id": "q57"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "medium",
+  "q": "Kenya's rugby sevens team is called?",
+  "a": "Shujaa",
+  "w": [
+   "Simbas",
+   "Chui",
+   "Morans"
+  ],
+  "fact": "Shujaa won the 2016 Singapore Sevens.",
+  "id": "q58"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "medium",
+  "q": "Which Kenyan won 1500m Olympic gold in 1968?",
+  "a": "Kipchoge Keino",
+  "w": [
+   "Henry Rono",
+   "Paul Tergat",
+   "Moses Kiptanui"
+  ],
+  "fact": "Keino also won steeplechase gold in 1972.",
+  "id": "q59"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "medium",
+  "q": "Pamela Jelimo won 2008 Olympic gold in which event?",
+  "a": "800m",
+  "w": [
+   "1500m",
+   "5000m",
+   "Marathon"
+  ],
+  "fact": "She was the first African woman to win a Golden League jackpot.",
+  "id": "q60"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "medium",
+  "q": "Which Kenyan actress won an Oscar for \"12 Years a Slave\"?",
+  "a": "Lupita Nyong'o",
+  "w": [
+   "Sarah Hassan",
+   "Lenana Marete",
+   "Maqbul Mohammed"
+  ],
+  "fact": "She won Best Supporting Actress in 2014.",
+  "id": "q61"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "hard",
+  "q": "Which club has won the most Kenyan Premier League titles?",
+  "a": "Gor Mahia",
+  "w": [
+   "AFC Leopards",
+   "Tusker FC",
+   "Ulinzi Stars"
+  ],
+  "fact": "Gor Mahia is nicknamed K'Ogalo.",
+  "id": "q62"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Sports & Celebrities",
+  "diff": "hard",
+  "q": "The Mashemeji Derby is between AFC Leopards and which club?",
+  "a": "Gor Mahia",
+  "w": [
+   "Tusker",
+   "Sofapaka",
+   "Bandari"
+  ],
+  "fact": "It is Kenya's biggest football rivalry.",
+  "id": "q63"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "TV & Comedy",
+  "diff": "easy",
+  "q": "Which comedian hosts the Churchill Show?",
+  "a": "Daniel Ndambuki (Churchill)",
+  "w": [
+   "Eric Omondi",
+   "Njugush",
+   "Jalang'o"
+  ],
+  "fact": "The show started as stand-up in 2009.",
+  "id": "q64"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "TV & Comedy",
+  "diff": "easy",
+  "q": "Which actor plays the title role in \"Papa Shirandula\"?",
+  "a": "Charles Bukeko",
+  "w": [
+   "Eric Omondi",
+   "Daniel Ndambuki",
+   "Henry Desagu"
+  ],
+  "fact": "The show is a Citizen TV comedy.",
+  "id": "q65"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "TV & Comedy",
+  "diff": "medium",
+  "q": "Which media house owns Citizen TV?",
+  "a": "Royal Media Services",
+  "w": [
+   "Nation Media Group",
+   "Standard Group",
+   "Mediamax"
+  ],
+  "fact": "Citizen TV is one of Kenya's most watched channels.",
+  "id": "q66"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "TV & Comedy",
+  "diff": "medium",
+  "q": "\"Inspekta Mwala\" is a Kenyan show about?",
+  "a": "A police inspector",
+  "w": [
+   "A village chief",
+   "A matatu driver",
+   "A doctor"
+  ],
+  "fact": "It is a long-running comedy-drama.",
+  "id": "q67"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "TV & Comedy",
+  "diff": "medium",
+  "q": "Njugush is a popular Kenyan comedian married to which fellow content creator?",
+  "a": "Celestine Ndinda (Wakavinye)",
+  "w": [
+   "Mammito",
+   "Milly Chebby",
+   "Sandra Dacha"
+  ],
+  "fact": "Their sketches and family videos are hugely popular.",
+  "id": "q68"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "easy",
+  "q": "Who was South Africa's first democratically elected president?",
+  "a": "Nelson Mandela",
+  "w": [
+   "Thabo Mbeki",
+   "Jacob Zuma",
+   "F.W. de Klerk"
+  ],
+  "fact": "He took office in 1994.",
+  "id": "q69"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "easy",
+  "q": "Which African country was never formally colonised and defeated Italy at Adwa in 1896?",
+  "a": "Ethiopia",
+  "w": [
+   "Liberia",
+   "Egypt",
+   "Morocco"
+  ],
+  "fact": "Adwa remains a symbol of African resistance.",
+  "id": "q70"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Which was the first sub-Saharan African country to gain independence from colonial rule (1957)?",
+  "a": "Ghana",
+  "w": [
+   "Nigeria",
+   "Kenya",
+   "Senegal"
+  ],
+  "fact": "Kwame Nkrumah led it to independence.",
+  "id": "q71"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Which African empire's ruler Mansa Musa was famed for wealth?",
+  "a": "Mali Empire",
+  "w": [
+   "Zulu Kingdom",
+   "Ashanti Empire",
+   "Aksum"
+  ],
+  "fact": "He made a famous pilgrimage to Mecca in 1324.",
+  "id": "q72"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Which city was the capital of the ancient Kingdom of Kush?",
+  "a": "Meroë",
+  "w": [
+   "Carthage",
+   "Timbuktu",
+   "Great Zimbabwe"
+  ],
+  "fact": "Its pyramids are in modern Sudan.",
+  "id": "q73"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Who led the Zulu Kingdom to its greatest expansion?",
+  "a": "Shaka",
+  "w": [
+   "Cetshwayo",
+   "Dingane",
+   "Moshoeshoe"
+  ],
+  "fact": "Shaka ruled from 1816 to 1828.",
+  "id": "q74"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Which Burkinabé president, called \"Africa's Che Guevara,\" was killed in 1987?",
+  "a": "Thomas Sankara",
+  "w": [
+   "Patrice Lumumba",
+   "Kwame Nkrumah",
+   "Samora Machel"
+  ],
+  "fact": "He renamed Upper Volta to Burkina Faso.",
+  "id": "q75"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Which was Africa's first independent republic established by freed slaves?",
+  "a": "Liberia",
+  "w": [
+   "Sierra Leone",
+   "Ghana",
+   "Gambia"
+  ],
+  "fact": "Liberia declared independence in 1847.",
+  "id": "q76"
+ },
+ {
+  "cat": "African",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Who was the first Prime Minister of the Congo, killed in 1961?",
+  "a": "Patrice Lumumba",
+  "w": [
+   "Mobutu Sese Seko",
+   "Joseph Kasa-Vubu",
+   "Laurent Kabila"
+  ],
+  "fact": "He is a hero of African independence.",
+  "id": "q77"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "easy",
+  "q": "Which African country is the home of Nollywood?",
+  "a": "Nigeria",
+  "w": [
+   "Ghana",
+   "Kenya",
+   "Egypt"
+  ],
+  "fact": "Nollywood is one of the largest film industries in the world by volume.",
+  "id": "q78"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "easy",
+  "q": "What is \"jollof rice\" famous for in West Africa?",
+  "a": "A debated favourite dish",
+  "w": [
+   "A national flag",
+   "A musical instrument",
+   "A dance"
+  ],
+  "fact": "Nigeria and Ghana love to argue over the best jollof.",
+  "id": "q79"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "medium",
+  "q": "Which is the largest country in Africa by area?",
+  "a": "Algeria",
+  "w": [
+   "DR Congo",
+   "Sudan",
+   "Libya"
+  ],
+  "fact": "Algeria overtook Sudan after South Sudan split off.",
+  "id": "q80"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "medium",
+  "q": "Which river is the longest in Africa?",
+  "a": "Nile",
+  "w": [
+   "Congo",
+   "Niger",
+   "Zambezi"
+  ],
+  "fact": "It flows about 6,650 km into the Mediterranean.",
+  "id": "q81"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "medium",
+  "q": "Which desert covers much of North Africa?",
+  "a": "Sahara",
+  "w": [
+   "Kalahari",
+   "Namib",
+   "Gobi"
+  ],
+  "fact": "It is the largest hot desert in the world.",
+  "id": "q82"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "medium",
+  "q": "In which country is the Vodun festival (Fête du Vodoun) celebrated?",
+  "a": "Benin",
+  "w": [
+   "Kenya",
+   "Egypt",
+   "Zambia"
+  ],
+  "fact": "Benin is considered the birthplace of Vodun.",
+  "id": "q83"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "medium",
+  "q": "Which dish of fermented flatbread is Ethiopia's national dish base?",
+  "a": "Injera",
+  "w": [
+   "Fufu",
+   "Chapati",
+   "Bunny chow"
+  ],
+  "fact": "Injera is made from teff.",
+  "id": "q84"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "hard",
+  "q": "Which Tanzanian archipelago is famous for spices and Stone Town?",
+  "a": "Zanzibar",
+  "w": [
+   "Lamu",
+   "Pemba",
+   "Mafia"
+  ],
+  "fact": "Stone Town is a UNESCO World Heritage Site.",
+  "id": "q85"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "hard",
+  "q": "What is the traditional Ghanaian woven cloth called?",
+  "a": "Kente",
+  "w": [
+   "Kitenge",
+   "Ankara",
+   "Shweshwe"
+  ],
+  "fact": "Kente comes from the Ashanti people.",
+  "id": "q86"
+ },
+ {
+  "cat": "African",
+  "sub": "Culture",
+  "diff": "hard",
+  "q": "Which language family does Swahili belong to?",
+  "a": "Bantu",
+  "w": [
+   "Semitic",
+   "Cushitic",
+   "Nilotic"
+  ],
+  "fact": "Swahili has many Arabic loanwords.",
+  "id": "q87"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "easy",
+  "q": "Amapiano originated in which country?",
+  "a": "South Africa",
+  "w": [
+   "Nigeria",
+   "Ghana",
+   "Tanzania"
+  ],
+  "fact": "It grew in Gauteng townships around 2012.",
+  "id": "q88"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "easy",
+  "q": "Burna Boy and Wizkid are from which country?",
+  "a": "Nigeria",
+  "w": [
+   "Ghana",
+   "South Africa",
+   "Kenya"
+  ],
+  "fact": "Both are global Afrobeats stars.",
+  "id": "q89"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "easy",
+  "q": "Diamond Platnumz is a star of which genre?",
+  "a": "Bongo Flava",
+  "w": [
+   "Amapiano",
+   "Highlife",
+   "Soukous"
+  ],
+  "fact": "Bongo Flava comes from Tanzania.",
+  "id": "q90"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Who is known as the \"Father of Afrobeat\"?",
+  "a": "Fela Kuti",
+  "w": [
+   "King Sunny Ade",
+   "Femi Kuti",
+   "Sunny Ade"
+  ],
+  "fact": "Fela founded the Afrika 70 band and the Shrine.",
+  "id": "q91"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Which Burna Boy album won the 2021 Grammy for Best Global Music Album?",
+  "a": "Twice as Tall",
+  "w": [
+   "African Giant",
+   "Love, Damini",
+   "I Told Them"
+  ],
+  "fact": "Burna Boy was the first Nigerian solo act to win that award.",
+  "id": "q92"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Who sang \"Jerusalema,\" a 2019 global dance hit?",
+  "a": "Master KG",
+  "w": [
+   "Black Coffee",
+   "DJ Maphorisa",
+   "Kabza De Small"
+  ],
+  "fact": "It sparked a worldwide dance challenge.",
+  "id": "q93"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "medium",
+  "q": "Which South African DJ is known for \"Drive\" and \"Superman\"?",
+  "a": "Black Coffee",
+  "w": [
+   "DJ Maphorisa",
+   "Prince Kaybee",
+   "Major League"
+  ],
+  "fact": "He won a Grammy in 2022.",
+  "id": "q94"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "hard",
+  "q": "Which genre is Soukous associated with?",
+  "a": "Congo",
+  "w": [
+   "Mali",
+   "Sudan",
+   "Egypt"
+  ],
+  "fact": "Rumba from the Congos evolved into soukous.",
+  "id": "q95"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "hard",
+  "q": "Who is the Malian singer known as the \"Golden Voice of Africa\"?",
+  "a": "Salif Keita",
+  "w": [
+   "Youssou N'Dour",
+   "Angélique Kidjo",
+   "Ali Farka Touré"
+  ],
+  "fact": "He is an albino musician from Mali.",
+  "id": "q96"
+ },
+ {
+  "cat": "African",
+  "sub": "Music",
+  "diff": "hard",
+  "q": "Which Senegalese singer sang \"7 Seconds\" with Neneh Cherry?",
+  "a": "Youssou N'Dour",
+  "w": [
+   "Baaba Maal",
+   "Ismael Lo",
+   "Cheikh Lo"
+  ],
+  "fact": "It was a huge 1994 European hit.",
+  "id": "q97"
+ },
+ {
+  "cat": "African",
+  "sub": "Nollywood & Leaders",
+  "diff": "easy",
+  "q": "Who is Nigeria's president elected in 2023?",
+  "a": "Bola Tinubu",
+  "w": [
+   "Muhammadu Buhari",
+   "Goodluck Jonathan",
+   "Atiku Abubakar"
+  ],
+  "fact": "He was sworn in on 29 May 2023.",
+  "id": "q98"
+ },
+ {
+  "cat": "African",
+  "sub": "Nollywood & Leaders",
+  "diff": "medium",
+  "q": "Who was Tanzania's first president?",
+  "a": "Julius Nyerere",
+  "w": [
+   "Ali Hassan Mwinyi",
+   "Benjamin Mkapa",
+   "John Magufuli"
+  ],
+  "fact": "He was called Mwalimu, meaning teacher.",
+  "id": "q99"
+ },
+ {
+  "cat": "African",
+  "sub": "Nollywood & Leaders",
+  "diff": "medium",
+  "q": "Which Nigerian actress directed the film \"Lionheart\"?",
+  "a": "Genevieve Nnaji",
+  "w": [
+   "Omotola Jalade",
+   "Funke Akindele",
+   "Mercy Johnson"
+  ],
+  "fact": "Genevieve directed \"Lionheart\", Netflix's first Nigerian original film.",
+  "id": "q100"
+ },
+ {
+  "cat": "African",
+  "sub": "Nollywood & Leaders",
+  "diff": "medium",
+  "q": "Who was Ghana's first president?",
+  "a": "Kwame Nkrumah",
+  "w": [
+   "Jerry Rawlings",
+   "John Kufuor",
+   "Nana Akufo-Addo"
+  ],
+  "fact": "Ghana became independent in 1957.",
+  "id": "q101"
+ },
+ {
+  "cat": "African",
+  "sub": "Nollywood & Leaders",
+  "diff": "hard",
+  "q": "Who became Africa's first elected female head of state in 2006?",
+  "a": "Ellen Johnson Sirleaf",
+  "w": [
+   "Joyce Banda",
+   "Samia Suluhu",
+   "Sahle-Work Zewde"
+  ],
+  "fact": "She led Liberia and won the Nobel Peace Prize in 2011.",
+  "id": "q102"
+ },
+ {
+  "cat": "African",
+  "sub": "Nollywood & Leaders",
+  "diff": "hard",
+  "q": "Which Nigerian film \"Lionheart\" was the first Nigerian Netflix original directed by?",
+  "a": "Genevieve Nnaji",
+  "w": [
+   "Kunle Afolayan",
+   "Kemi Adetiba",
+   "Mo Abudu"
+  ],
+  "fact": "It premiered in 2018.",
+  "id": "q103"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "easy",
+  "q": "What planet is known as the Red Planet?",
+  "a": "Mars",
+  "w": [
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "fact": "Its colour comes from iron oxide dust.",
+  "id": "q104"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "easy",
+  "q": "How many continents are there?",
+  "a": "7",
+  "w": [
+   "5",
+   "6",
+   "8"
+  ],
+  "fact": "They are Africa, Antarctica, Asia, Australia, Europe, North America and South America.",
+  "id": "q105"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "easy",
+  "q": "What gas do plants absorb from the air?",
+  "a": "Carbon dioxide",
+  "w": [
+   "Oxygen",
+   "Nitrogen",
+   "Helium"
+  ],
+  "fact": "They release oxygen in return.",
+  "id": "q106"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "easy",
+  "q": "What is H2O commonly known as?",
+  "a": "Water",
+  "w": [
+   "Salt",
+   "Hydrogen peroxide",
+   "Ammonia"
+  ],
+  "fact": "Two hydrogen atoms bond with one oxygen.",
+  "id": "q107"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the hardest natural substance?",
+  "a": "Diamond",
+  "w": [
+   "Gold",
+   "Quartz",
+   "Iron"
+  ],
+  "fact": "It scores 10 on the Mohs scale.",
+  "id": "q108"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "Which planet has the most prominent rings?",
+  "a": "Saturn",
+  "w": [
+   "Mars",
+   "Earth",
+   "Mercury"
+  ],
+  "fact": "Its rings are mostly ice particles.",
+  "id": "q109"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the largest organ of the human body?",
+  "a": "Skin",
+  "w": [
+   "Liver",
+   "Heart",
+   "Lungs"
+  ],
+  "fact": "Skin covers about 2 square metres in adults.",
+  "id": "q110"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the speed of light, roughly?",
+  "a": "300,000 km per second",
+  "w": [
+   "30,000 km per second",
+   "3,000 km per second",
+   "3 million km per second"
+  ],
+  "fact": "Light takes about 8 minutes to reach Earth from the Sun.",
+  "id": "q111"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the powerhouse of the cell?",
+  "a": "Mitochondria",
+  "w": [
+   "Nucleus",
+   "Ribosome",
+   "Golgi body"
+  ],
+  "fact": "Mitochondria produce ATP.",
+  "id": "q112"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "Which scientist developed the theory of general relativity?",
+  "a": "Albert Einstein",
+  "w": [
+   "Isaac Newton",
+   "Niels Bohr",
+   "Galileo"
+  ],
+  "fact": "It was published in 1915.",
+  "id": "q113"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the lightest element?",
+  "a": "Hydrogen",
+  "w": [
+   "Helium",
+   "Lithium",
+   "Oxygen"
+  ],
+  "fact": "Hydrogen has atomic number 1.",
+  "id": "q114"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "easy",
+  "q": "Who was the first person to walk on the Moon?",
+  "a": "Neil Armstrong",
+  "w": [
+   "Buzz Aldrin",
+   "Yuri Gagarin",
+   "John Glenn"
+  ],
+  "fact": "He stepped out of Apollo 11 in 1969.",
+  "id": "q115"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "easy",
+  "q": "Which ancient civilisation built the pyramids of Giza?",
+  "a": "Egyptians",
+  "w": [
+   "Romans",
+   "Greeks",
+   "Aztecs"
+  ],
+  "fact": "The Great Pyramid is about 4,500 years old.",
+  "id": "q116"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "medium",
+  "q": "In which year did World War II end?",
+  "a": "1945",
+  "w": [
+   "1939",
+   "1950",
+   "1918"
+  ],
+  "fact": "Japan's surrender came in September 1945.",
+  "id": "q117"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Who was the first emperor of Rome?",
+  "a": "Augustus",
+  "w": [
+   "Julius Caesar",
+   "Nero",
+   "Constantine"
+  ],
+  "fact": "He ruled from 27 BC.",
+  "id": "q118"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "medium",
+  "q": "Which wall fell in 1989, symbolising the end of the Cold War division of Germany?",
+  "a": "Berlin Wall",
+  "w": [
+   "Great Wall",
+   "Hadrian's Wall",
+   "Wailing Wall"
+  ],
+  "fact": "Germany reunited in 1990.",
+  "id": "q119"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Which ship sank on its maiden voyage in 1912?",
+  "a": "Titanic",
+  "w": [
+   "Lusitania",
+   "Bismarck",
+   "Mayflower"
+  ],
+  "fact": "It struck an iceberg in the North Atlantic.",
+  "id": "q120"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Who led the Haitian Revolution against French rule?",
+  "a": "Toussaint Louverture",
+  "w": [
+   "Simon Bolivar",
+   "Jean-Jacques Dessalines",
+   "Henri Christophe"
+  ],
+  "fact": "Haiti became independent in 1804.",
+  "id": "q121"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "History",
+  "diff": "hard",
+  "q": "Which empire did Genghis Khan found?",
+  "a": "Mongol Empire",
+  "w": [
+   "Ottoman Empire",
+   "Persian Empire",
+   "Roman Empire"
+  ],
+  "fact": "It became the largest contiguous land empire.",
+  "id": "q122"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "easy",
+  "q": "How many players are on a football (soccer) team on the pitch?",
+  "a": "11",
+  "w": [
+   "9",
+   "10",
+   "12"
+  ],
+  "fact": "That includes the goalkeeper.",
+  "id": "q123"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "easy",
+  "q": "Which country won the 2022 FIFA World Cup?",
+  "a": "Argentina",
+  "w": [
+   "France",
+   "Brazil",
+   "Croatia"
+  ],
+  "fact": "Lionel Messi finally lifted the trophy in Qatar.",
+  "id": "q124"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "easy",
+  "q": "How often are the Summer Olympics held?",
+  "a": "Every 4 years",
+  "w": [
+   "Every 2 years",
+   "Every 3 years",
+   "Every 5 years"
+  ],
+  "fact": "Paris hosted them in 2024.",
+  "id": "q125"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "medium",
+  "q": "In which sport would you perform a slam dunk?",
+  "a": "Basketball",
+  "w": [
+   "Volleyball",
+   "Tennis",
+   "Rugby"
+  ],
+  "fact": "Michael Jordan made it iconic.",
+  "id": "q126"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "medium",
+  "q": "Which tennis player has won the most Grand Slam men's singles titles (24)?",
+  "a": "Novak Djokovic",
+  "w": [
+   "Roger Federer",
+   "Rafael Nadal",
+   "Pete Sampras"
+  ],
+  "fact": "He passed Nadal's 22 in 2023.",
+  "id": "q127"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "medium",
+  "q": "Which country hosted the 2010 FIFA World Cup?",
+  "a": "South Africa",
+  "w": [
+   "Brazil",
+   "Germany",
+   "Kenya"
+  ],
+  "fact": "It was the first World Cup on African soil.",
+  "id": "q128"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "hard",
+  "q": "Which athlete holds the 100m world record of 9.58s?",
+  "a": "Usain Bolt",
+  "w": [
+   "Tyson Gay",
+   "Yohan Blake",
+   "Justin Gatlin"
+  ],
+  "fact": "He set it in Berlin in 2009.",
+  "id": "q129"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Sports",
+  "diff": "hard",
+  "q": "Who won the first FIFA World Cup in 1930?",
+  "a": "Uruguay",
+  "w": [
+   "Brazil",
+   "Argentina",
+   "Italy"
+  ],
+  "fact": "Uruguay also hosted it.",
+  "id": "q130"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "easy",
+  "q": "How many days are in a leap year?",
+  "a": "366",
+  "w": [
+   "365",
+   "364",
+   "367"
+  ],
+  "fact": "February gets an extra day.",
+  "id": "q131"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "easy",
+  "q": "What is the largest ocean?",
+  "a": "Pacific Ocean",
+  "w": [
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "fact": "It covers about a third of Earth's surface.",
+  "id": "q132"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "easy",
+  "q": "Which animal is known as the King of the Jungle?",
+  "a": "Lion",
+  "w": [
+   "Tiger",
+   "Elephant",
+   "Leopard"
+  ],
+  "fact": "Lions actually live on savannas, not jungles.",
+  "id": "q133"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "medium",
+  "q": "What is the currency of Japan?",
+  "a": "Yen",
+  "w": [
+   "Won",
+   "Yuan",
+   "Ringgit"
+  ],
+  "fact": "The symbol is ¥.",
+  "id": "q134"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "medium",
+  "q": "Which is the tallest mountain on Earth above sea level?",
+  "a": "Mount Everest",
+  "w": [
+   "K2",
+   "Kilimanjaro",
+   "Denali"
+  ],
+  "fact": "It is 8,849 m high.",
+  "id": "q135"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "medium",
+  "q": "How many strings does a standard guitar have?",
+  "a": "6",
+  "w": [
+   "4",
+   "5",
+   "8"
+  ],
+  "fact": "Bass guitars usually have 4.",
+  "id": "q136"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "hard",
+  "q": "Which is the smallest country in the world?",
+  "a": "Vatican City",
+  "w": [
+   "Monaco",
+   "San Marino",
+   "Liechtenstein"
+  ],
+  "fact": "It covers about 0.44 square kilometres.",
+  "id": "q137"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "General Knowledge",
+  "diff": "hard",
+  "q": "Which language has the most native speakers?",
+  "a": "Mandarin Chinese",
+  "w": [
+   "English",
+   "Spanish",
+   "Hindi"
+  ],
+  "fact": "Over 900 million people speak it natively.",
+  "id": "q138"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "easy",
+  "q": "Which film features the character Simba?",
+  "a": "The Lion King",
+  "w": [
+   "Madagascar",
+   "Tarzan",
+   "Jungle Book"
+  ],
+  "fact": "The Lion King was released in 1994.",
+  "id": "q139"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "easy",
+  "q": "Who plays Iron Man in the Marvel films?",
+  "a": "Robert Downey Jr.",
+  "w": [
+   "Chris Evans",
+   "Chris Hemsworth",
+   "Mark Ruffalo"
+  ],
+  "fact": "He first played Tony Stark in 2008.",
+  "id": "q140"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "easy",
+  "q": "Which wizard school does Harry Potter attend?",
+  "a": "Hogwarts",
+  "w": [
+   "Beauxbatons",
+   "Durmstrang",
+   "Ilvermorny"
+  ],
+  "fact": "The Hogwarts Express leaves from Platform 9 3/4.",
+  "id": "q141"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "medium",
+  "q": "Which 1997 film had the line \"I'm the king of the world!\"?",
+  "a": "Titanic",
+  "w": [
+   "Avatar",
+   "Gladiator",
+   "Jaws"
+  ],
+  "fact": "Leonardo DiCaprio said it at the ship's bow.",
+  "id": "q142"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "medium",
+  "q": "Who directed \"Inception\"?",
+  "a": "Christopher Nolan",
+  "w": [
+   "Steven Spielberg",
+   "James Cameron",
+   "Ridley Scott"
+  ],
+  "fact": "It premiered in 2010.",
+  "id": "q143"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "medium",
+  "q": "Which film won Best Picture at the 2020 Oscars, the first non-English winner?",
+  "a": "Parasite",
+  "w": [
+   "1917",
+   "Joker",
+   "Roma"
+  ],
+  "fact": "It is a South Korean film directed by Bong Joon-ho.",
+  "id": "q144"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "hard",
+  "q": "Which actor played the Joker and won a posthumous Oscar for \"The Dark Knight\"?",
+  "a": "Heath Ledger",
+  "w": [
+   "Joaquin Phoenix",
+   "Jared Leto",
+   "Jack Nicholson"
+  ],
+  "fact": "He won Best Supporting Actor in 2009.",
+  "id": "q145"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Hollywood",
+  "diff": "hard",
+  "q": "Which is the highest-grossing film of all time (unadjusted)?",
+  "a": "Avatar",
+  "w": [
+   "Avengers: Endgame",
+   "Titanic",
+   "Star Wars: The Force Awakens"
+  ],
+  "fact": "It regained the top spot after a 2022 re-release.",
+  "id": "q146"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Netflix & TV",
+  "diff": "easy",
+  "q": "Which Netflix series features a game with green tracksuits?",
+  "a": "Squid Game",
+  "w": [
+   "Money Heist",
+   "Dark",
+   "Stranger Things"
+  ],
+  "fact": "It is a South Korean survival drama.",
+  "id": "q147"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Netflix & TV",
+  "diff": "easy",
+  "q": "In Money Heist, what colour jumpsuits do the robbers wear?",
+  "a": "Red",
+  "w": [
+   "Blue",
+   "Green",
+   "Yellow"
+  ],
+  "fact": "They wear Dalí masks too.",
+  "id": "q148"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Netflix & TV",
+  "diff": "medium",
+  "q": "Which Netflix show is set in Hawkins, Indiana?",
+  "a": "Stranger Things",
+  "w": [
+   "Ozark",
+   "The Crown",
+   "Bridgerton"
+  ],
+  "fact": "The kids battle the Upside Down.",
+  "id": "q149"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Netflix & TV",
+  "diff": "medium",
+  "q": "Which TV show features the Iron Throne?",
+  "a": "Game of Thrones",
+  "w": [
+   "The Witcher",
+   "Vikings",
+   "Merlin"
+  ],
+  "fact": "The books are called A Song of Ice and Fire.",
+  "id": "q150"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Netflix & TV",
+  "diff": "medium",
+  "q": "Which sitcom is set in a Central Perk cafe?",
+  "a": "Friends",
+  "w": [
+   "Seinfeld",
+   "Cheers",
+   "How I Met Your Mother"
+  ],
+  "fact": "It ran from 1994 to 2004.",
+  "id": "q151"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Netflix & TV",
+  "diff": "hard",
+  "q": "Who created Breaking Bad?",
+  "a": "Vince Gilligan",
+  "w": [
+   "David Chase",
+   "Matthew Weiner",
+   "Shonda Rhimes"
+  ],
+  "fact": "Bryan Cranston played Walter White.",
+  "id": "q152"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Netflix & TV",
+  "diff": "hard",
+  "q": "Which show features the character Eleven?",
+  "a": "Stranger Things",
+  "w": [
+   "The OA",
+   "Dark",
+   "Black Mirror"
+  ],
+  "fact": "She is played by Millie Bobby Brown.",
+  "id": "q153"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Nollywood & Quotes",
+  "diff": "easy",
+  "q": "Which country's film industry is called Nollywood?",
+  "a": "Nigeria",
+  "w": [
+   "Ghana",
+   "Kenya",
+   "South Africa"
+  ],
+  "fact": "It produces thousands of films a year.",
+  "id": "q154"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Nollywood & Quotes",
+  "diff": "medium",
+  "q": "Which Nigerian comedy star is known for \"Jenifa's Diary\"?",
+  "a": "Funke Akindele",
+  "w": [
+   "Mercy Johnson",
+   "Omotola Jalade",
+   "Rita Dominic"
+  ],
+  "fact": "Jenifa became a hit in 2008.",
+  "id": "q155"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Nollywood & Quotes",
+  "diff": "medium",
+  "q": "Which Nollywood film was Nigeria's 2019 Oscar submission and Netflix's first Nigerian original?",
+  "a": "Lionheart",
+  "w": [
+   "The Wedding Party",
+   "King of Boys",
+   "Eyimofe"
+  ],
+  "fact": "It was directed by Genevieve Nnaji.",
+  "id": "q156"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Nollywood & Quotes",
+  "diff": "medium",
+  "q": "Who said \"May the Force be with you\"?",
+  "a": "Star Wars characters",
+  "w": [
+   "Harry Potter",
+   "Gandalf",
+   "Superman"
+  ],
+  "fact": "It is one of cinema's most famous lines.",
+  "id": "q157"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Nollywood & Quotes",
+  "diff": "medium",
+  "q": "Which movie features the line \"Here's looking at you, kid\"?",
+  "a": "Casablanca",
+  "w": [
+   "Gone with the Wind",
+   "Titanic",
+   "Rocky"
+  ],
+  "fact": "Humphrey Bogart said it in 1942.",
+  "id": "q158"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Nollywood & Quotes",
+  "diff": "hard",
+  "q": "Which film includes the quote \"Why so serious?\"",
+  "a": "The Dark Knight",
+  "w": [
+   "Batman Returns",
+   "Joker",
+   "Suicide Squad"
+  ],
+  "fact": "The Joker says it during the film.",
+  "id": "q159"
+ },
+ {
+  "cat": "Movies & TV",
+  "sub": "Nollywood & Quotes",
+  "diff": "hard",
+  "q": "Which quote is from The Godfather?",
+  "a": "I'm gonna make him an offer he can't refuse",
+  "w": [
+   "Houston, we have a problem",
+   "You can't handle the truth",
+   "Show me the money"
+  ],
+  "fact": "Marlon Brando's Vito Corleone said it.",
+  "id": "q160"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "easy",
+  "q": "Who is known as the \"King of Pop\"?",
+  "a": "Michael Jackson",
+  "w": [
+   "Elvis Presley",
+   "Prince",
+   "Justin Bieber"
+  ],
+  "fact": "His album Thriller is the best-selling ever.",
+  "id": "q161"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "easy",
+  "q": "Which singer released the album \"Lemonade\"?",
+  "a": "Beyoncé",
+  "w": [
+   "Rihanna",
+   "Adele",
+   "Taylor Swift"
+  ],
+  "fact": "It was released in 2016.",
+  "id": "q162"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "easy",
+  "q": "Which Nigerian singer is known as \"African Giant\"?",
+  "a": "Burna Boy",
+  "w": [
+   "Davido",
+   "Wizkid",
+   "Rema"
+  ],
+  "fact": "Burna Boy released the album of the same name in 2019.",
+  "id": "q163"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "medium",
+  "q": "Which artist sang \"Rolling in the Deep\"?",
+  "a": "Adele",
+  "w": [
+   "Amy Winehouse",
+   "Duffy",
+   "Lorde"
+  ],
+  "fact": "It was a 2010 smash.",
+  "id": "q164"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "medium",
+  "q": "Which rapper released the album \"The Marshall Mathers LP\"?",
+  "a": "Eminem",
+  "w": [
+   "Jay-Z",
+   "Drake",
+   "Kanye West"
+  ],
+  "fact": "It came out in 2000.",
+  "id": "q165"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "medium",
+  "q": "Which group sang \"Dancing Queen\"?",
+  "a": "ABBA",
+  "w": [
+   "Bee Gees",
+   "Queen",
+   "The Carpenters"
+  ],
+  "fact": "They are from Sweden.",
+  "id": "q166"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "hard",
+  "q": "Who sang \"Essence\" featuring Tems?",
+  "a": "Wizkid",
+  "w": [
+   "Davido",
+   "Rema",
+   "Fireboy DML"
+  ],
+  "fact": "Essence was nominated for a Grammy.",
+  "id": "q167"
+ },
+ {
+  "cat": "Music",
+  "sub": "Artists",
+  "diff": "hard",
+  "q": "Which band released \"Bohemian Rhapsody\"?",
+  "a": "Queen",
+  "w": [
+   "The Beatles",
+   "Led Zeppelin",
+   "Pink Floyd"
+  ],
+  "fact": "It was released in 1975.",
+  "id": "q168"
+ },
+ {
+  "cat": "Music",
+  "sub": "Finish the Title",
+  "diff": "easy",
+  "q": "Finish the song title: \"Baby ___\" by Justin Bieber",
+  "a": "Baby",
+  "w": [
+   "Love",
+   "Girl",
+   "Shorty"
+  ],
+  "fact": "The 2010 hit was his breakthrough single.",
+  "id": "q169"
+ },
+ {
+  "cat": "Music",
+  "sub": "Finish the Title",
+  "diff": "easy",
+  "q": "Finish the title: \"Shape of ___\" by Ed Sheeran",
+  "a": "You",
+  "w": [
+   "Me",
+   "Love",
+   "Hearts"
+  ],
+  "fact": "It was released in 2017.",
+  "id": "q170"
+ },
+ {
+  "cat": "Music",
+  "sub": "Finish the Title",
+  "diff": "medium",
+  "q": "Finish the title: \"Blinding ___\" by The Weeknd",
+  "a": "Lights",
+  "w": [
+   "Dreams",
+   "Eyes",
+   "Stars"
+  ],
+  "fact": "It topped charts in 2020.",
+  "id": "q171"
+ },
+ {
+  "cat": "Music",
+  "sub": "Finish the Title",
+  "diff": "medium",
+  "q": "Which artist released \"Thriller\"?",
+  "a": "Michael Jackson",
+  "w": [
+   "Prince",
+   "Lionel Richie",
+   "Stevie Wonder"
+  ],
+  "fact": "Its video runs nearly 14 minutes.",
+  "id": "q172"
+ },
+ {
+  "cat": "Music",
+  "sub": "Finish the Title",
+  "diff": "medium",
+  "q": "Finish the title: \"Bad ___\" by Billie Eilish",
+  "a": "Guy",
+  "w": [
+   "Boy",
+   "Girl",
+   "Dream"
+  ],
+  "fact": "It was released in 2019.",
+  "id": "q173"
+ },
+ {
+  "cat": "Music",
+  "sub": "Finish the Title",
+  "diff": "hard",
+  "q": "Finish the title: \"Smells Like Teen ___\" by Nirvana",
+  "a": "Spirit",
+  "w": [
+   "Dreams",
+   "Love",
+   "Hearts"
+  ],
+  "fact": "It was released in 1991.",
+  "id": "q174"
+ },
+ {
+  "cat": "Music",
+  "sub": "Decade Hits",
+  "diff": "easy",
+  "q": "Which decade did the Beatles dominate?",
+  "a": "1960s",
+  "w": [
+   "1980s",
+   "1990s",
+   "2000s"
+  ],
+  "fact": "They released \"Hey Jude\" in 1968.",
+  "id": "q175"
+ },
+ {
+  "cat": "Music",
+  "sub": "Decade Hits",
+  "diff": "medium",
+  "q": "Which decade gave us \"Billie Jean\" and \"Like a Virgin\"?",
+  "a": "1980s",
+  "w": [
+   "1960s",
+   "1970s",
+   "2000s"
+  ],
+  "fact": "MTV launched in 1981.",
+  "id": "q176"
+ },
+ {
+  "cat": "Music",
+  "sub": "Decade Hits",
+  "diff": "medium",
+  "q": "\"Macarena\" was a big hit in which decade?",
+  "a": "1990s",
+  "w": [
+   "1970s",
+   "1980s",
+   "2010s"
+  ],
+  "fact": "Los del Río released it in 1993.",
+  "id": "q177"
+ },
+ {
+  "cat": "Music",
+  "sub": "Decade Hits",
+  "diff": "medium",
+  "q": "Which decade is associated with disco and the Bee Gees?",
+  "a": "1970s",
+  "w": [
+   "1950s",
+   "1990s",
+   "2010s"
+  ],
+  "fact": "Saturday Night Fever came out in 1977.",
+  "id": "q178"
+ },
+ {
+  "cat": "Music",
+  "sub": "Decade Hits",
+  "diff": "hard",
+  "q": "\"Gangnam Style\" topped YouTube views first in which year?",
+  "a": "2012",
+  "w": [
+   "2008",
+   "2015",
+   "2018"
+  ],
+  "fact": "It was the first video to reach one billion views.",
+  "id": "q179"
+ },
+ {
+  "cat": "Music",
+  "sub": "Decade Hits",
+  "diff": "hard",
+  "q": "\"Despacito\" was a global smash in which year?",
+  "a": "2017",
+  "w": [
+   "2010",
+   "2014",
+   "2020"
+  ],
+  "fact": "It became one of the most streamed songs ever.",
+  "id": "q180"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "easy",
+  "q": "Which Kenyan comedian is famous for the \"Wife Material\" skits?",
+  "a": "Eric Omondi",
+  "w": [
+   "Trevor Noah",
+   "Kevin Hart",
+   "Basketmouth"
+  ],
+  "fact": "Eric Omondi is one of East Africa's biggest comedy names.",
+  "id": "q181"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "easy",
+  "q": "Which South African comedian hosted The Daily Show?",
+  "a": "Trevor Noah",
+  "w": [
+   "Loyiso Gola",
+   "Kagiso Lediga",
+   "Riaad Moosa"
+  ],
+  "fact": "He hosted from 2015 to 2022.",
+  "id": "q182"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "easy",
+  "q": "Which character is played by Rowan Atkinson?",
+  "a": "Mr. Bean",
+  "w": [
+   "Mr. Brown",
+   "Mr. Black",
+   "Mr. Green"
+  ],
+  "fact": "Bean first aired in 1990.",
+  "id": "q183"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "medium",
+  "q": "Which comedian is called \"the funniest man in America\" and starred in \"Jumanji\"?",
+  "a": "Kevin Hart",
+  "w": [
+   "Dave Chappelle",
+   "Chris Rock",
+   "Eddie Murphy"
+  ],
+  "fact": "Kevin Hart also hosts \"Cold as Balls\".",
+  "id": "q184"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "medium",
+  "q": "Which Nigerian comedian is known as \"Basketmouth\"?",
+  "a": "Bright Okpocha",
+  "w": [
+   "Ali Baba",
+   "I Go Dye",
+   "Bovi"
+  ],
+  "fact": "He is one of Africa's top comedians.",
+  "id": "q185"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "medium",
+  "q": "Which Churchill Show alumnus became a TV host and politician, known as Jalang'o?",
+  "a": "Felix Odiwuor",
+  "w": [
+   "Daniel Ndambuki",
+   "Eric Omondi",
+   "Henry Desagu"
+  ],
+  "fact": "He later became Lang'ata's Member of Parliament.",
+  "id": "q186"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "hard",
+  "q": "Which stand-up special is \"Sticks & Stones\" by?",
+  "a": "Dave Chappelle",
+  "w": [
+   "Eddie Murphy",
+   "Richard Pryor",
+   "Bill Burr"
+  ],
+  "fact": "It was released in 2019 on Netflix.",
+  "id": "q187"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Comedians",
+  "diff": "hard",
+  "q": "Which South African comedian made \"Born a Crime\" popular as a memoir?",
+  "a": "Trevor Noah",
+  "w": [
+   "Loyiso Gola",
+   "Mark Banks",
+   "Riaad Moosa"
+  ],
+  "fact": "It was published in 2016.",
+  "id": "q188"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "medium",
+  "q": "Which sitcom features the Bluth family?",
+  "a": "Arrested Development",
+  "w": [
+   "Friends",
+   "Modern Family",
+   "The Office"
+  ],
+  "fact": "It first aired in 2003.",
+  "id": "q189"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "easy",
+  "q": "In \"The Office\" (US), who is the Regional Manager?",
+  "a": "Michael Scott",
+  "w": [
+   "Dwight Schrute",
+   "Jim Halpert",
+   "Stanley Hudson"
+  ],
+  "fact": "Steve Carell played him.",
+  "id": "q190"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "medium",
+  "q": "Which sitcom features Sheldon Cooper?",
+  "a": "The Big Bang Theory",
+  "w": [
+   "Friends",
+   "Seinfeld",
+   "Cheers"
+  ],
+  "fact": "It ran for 12 seasons.",
+  "id": "q191"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "medium",
+  "q": "Which sitcom is about \"nothing\"?",
+  "a": "Seinfeld",
+  "w": [
+   "Frasier",
+   "Cheers",
+   "Friends"
+  ],
+  "fact": "Jerry Seinfeld and Larry David created it.",
+  "id": "q192"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "medium",
+  "q": "What is a group of flamingos called?",
+  "a": "A flamboyance",
+  "w": [
+   "A pinkness",
+   "A flock of fire",
+   "A parade"
+  ],
+  "fact": "The word flamboyance fits perfectly.",
+  "id": "q193"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "medium",
+  "q": "Which animal's fingerprints are almost identical to humans'?",
+  "a": "Koala",
+  "w": [
+   "Chimpanzee",
+   "Gorilla",
+   "Lemur"
+  ],
+  "fact": "Koala prints can confuse crime scenes.",
+  "id": "q194"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "hard",
+  "q": "Who played the lead in The Fresh Prince of Bel-Air?",
+  "a": "Will Smith",
+  "w": [
+   "Martin Lawrence",
+   "Eddie Murphy",
+   "Chris Tucker"
+  ],
+  "fact": "It aired from 1990 to 1996.",
+  "id": "q195"
+ },
+ {
+  "cat": "Comedy",
+  "sub": "Sitcoms & Funny Facts",
+  "diff": "hard",
+  "q": "Which character says \"How you doin'?\"",
+  "a": "Joey Tribbiani",
+  "w": [
+   "Chandler Bing",
+   "Ross Geller",
+   "Gunther"
+  ],
+  "fact": "Matt LeBlanc played him.",
+  "id": "q196"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "easy",
+  "q": "Which app is known for short dance videos?",
+  "a": "TikTok",
+  "w": [
+   "LinkedIn",
+   "Zoom",
+   "Slack"
+  ],
+  "fact": "It launched globally in 2018.",
+  "id": "q197"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "easy",
+  "q": "What do you call an Instagram video of up to 90 seconds?",
+  "a": "Reel",
+  "w": [
+   "Story",
+   "Post",
+   "Live"
+  ],
+  "fact": "Reels launched in 2020.",
+  "id": "q198"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "easy",
+  "q": "Which AI chatbot launched by OpenAI in 2022 went viral?",
+  "a": "ChatGPT",
+  "w": [
+   "Alexa",
+   "Siri",
+   "Cortana"
+  ],
+  "fact": "It reached 100 million users in about two months.",
+  "id": "q199"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "medium",
+  "q": "Which platform did Elon Musk rename \"X\"?",
+  "a": "Twitter",
+  "w": [
+   "Facebook",
+   "Snapchat",
+   "Reddit"
+  ],
+  "fact": "The rename happened in July 2023.",
+  "id": "q200"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "medium",
+  "q": "Which singer's \"Eras Tour\" became the highest-grossing tour ever?",
+  "a": "Taylor Swift",
+  "w": [
+   "Beyoncé",
+   "Adele",
+   "Harry Styles"
+  ],
+  "fact": "It grossed over a billion dollars.",
+  "id": "q201"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "medium",
+  "q": "Which two films gave us \"Barbenheimer\" in 2023?",
+  "a": "Barbie and Oppenheimer",
+  "w": [
+   "Avatar and Titanic",
+   "Frozen and Moana",
+   "Thor and Loki"
+  ],
+  "fact": "They opened on the same day, 21 July 2023.",
+  "id": "q202"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "medium",
+  "q": "What does \"GOAT\" stand for in sports talk?",
+  "a": "Greatest of all time",
+  "w": [
+   "Go on and try",
+   "Great old athlete team",
+   "Good only at tennis"
+  ],
+  "fact": "Used for Messi, Jordan and Serena.",
+  "id": "q203"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "hard",
+  "q": "Which singer coined the \"Hot Girl Summer\" trend?",
+  "a": "Megan Thee Stallion",
+  "w": [
+   "Cardi B",
+   "Nicki Minaj",
+   "Doja Cat"
+  ],
+  "fact": "It trended in 2019.",
+  "id": "q204"
+ },
+ {
+  "cat": "Pop Culture",
+  "sub": "Trending",
+  "diff": "hard",
+  "q": "Which app prompts you to post a photo at a random time each day?",
+  "a": "BeReal",
+  "w": [
+   "Clubhouse",
+   "Vine",
+   "Threads"
+  ],
+  "fact": "Its popularity peaked in 2022.",
+  "id": "q205"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Algeria?",
+  "a": "Algiers",
+  "w": [
+   "Libreville",
+   "Tripoli",
+   "Accra"
+  ],
+  "fact": "Algiers is the capital of Algeria.",
+  "id": "q206"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Algiers is the capital of which country?",
+  "a": "Algeria",
+  "w": [
+   "Benin",
+   "Eswatini",
+   "Ethiopia"
+  ],
+  "fact": "Algiers is the capital of Algeria.",
+  "id": "q207"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Angola?",
+  "a": "Luanda",
+  "w": [
+   "Libreville",
+   "Gaborone",
+   "Nairobi"
+  ],
+  "fact": "Luanda is the capital of Angola.",
+  "id": "q208"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Luanda is the capital of which country?",
+  "a": "Angola",
+  "w": [
+   "Senegal",
+   "Algeria",
+   "Kenya"
+  ],
+  "fact": "Luanda is the capital of Angola.",
+  "id": "q209"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Benin?",
+  "a": "Porto-Novo",
+  "w": [
+   "Moroni",
+   "Ouagadougou",
+   "Tripoli"
+  ],
+  "fact": "Porto-Novo is the capital of Benin.",
+  "id": "q210"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Porto-Novo is the capital of which country?",
+  "a": "Benin",
+  "w": [
+   "Mauritius",
+   "Mauritania",
+   "Eswatini"
+  ],
+  "fact": "Porto-Novo is the capital of Benin.",
+  "id": "q211"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Botswana?",
+  "a": "Gaborone",
+  "w": [
+   "Maseru",
+   "Accra",
+   "Harare"
+  ],
+  "fact": "Gaborone is the capital of Botswana.",
+  "id": "q212"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Gaborone is the capital of which country?",
+  "a": "Botswana",
+  "w": [
+   "Algeria",
+   "Togo",
+   "Mauritania"
+  ],
+  "fact": "Gaborone is the capital of Botswana.",
+  "id": "q213"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Burkina Faso?",
+  "a": "Ouagadougou",
+  "w": [
+   "Antananarivo",
+   "Port Louis",
+   "Tunis"
+  ],
+  "fact": "Ouagadougou is the capital of Burkina Faso.",
+  "id": "q214"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Ouagadougou is the capital of which country?",
+  "a": "Burkina Faso",
+  "w": [
+   "Mauritania",
+   "Kenya",
+   "Gambia"
+  ],
+  "fact": "Ouagadougou is the capital of Burkina Faso.",
+  "id": "q215"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Burundi?",
+  "a": "Gitega",
+  "w": [
+   "Abuja",
+   "Nouakchott",
+   "Cairo"
+  ],
+  "fact": "Gitega is the capital of Burundi.",
+  "id": "q216"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Gitega is the capital of which country?",
+  "a": "Burundi",
+  "w": [
+   "Libya",
+   "DR Congo",
+   "Algeria"
+  ],
+  "fact": "Gitega is the capital of Burundi.",
+  "id": "q217"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Cameroon?",
+  "a": "Yaoundé",
+  "w": [
+   "Windhoek",
+   "Niamey",
+   "Dodoma"
+  ],
+  "fact": "Yaoundé is the capital of Cameroon.",
+  "id": "q218"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Yaoundé is the capital of which country?",
+  "a": "Cameroon",
+  "w": [
+   "South Africa",
+   "Burundi",
+   "Comoros"
+  ],
+  "fact": "Yaoundé is the capital of Cameroon.",
+  "id": "q219"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Chad?",
+  "a": "N'Djamena",
+  "w": [
+   "Libreville",
+   "Freetown",
+   "Algiers"
+  ],
+  "fact": "N'Djamena is the capital of Chad.",
+  "id": "q220"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "N'Djamena is the capital of which country?",
+  "a": "Chad",
+  "w": [
+   "Mauritius",
+   "Madagascar",
+   "Sudan"
+  ],
+  "fact": "N'Djamena is the capital of Chad.",
+  "id": "q221"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Comoros?",
+  "a": "Moroni",
+  "w": [
+   "Windhoek",
+   "Lusaka",
+   "Khartoum"
+  ],
+  "fact": "Moroni is the capital of Comoros.",
+  "id": "q222"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Moroni is the capital of which country?",
+  "a": "Comoros",
+  "w": [
+   "South Sudan",
+   "Burkina Faso",
+   "Mauritius"
+  ],
+  "fact": "Moroni is the capital of Comoros.",
+  "id": "q223"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of DR Congo?",
+  "a": "Kinshasa",
+  "w": [
+   "Port Louis",
+   "Rabat",
+   "Abuja"
+  ],
+  "fact": "Kinshasa is the capital of DR Congo.",
+  "id": "q224"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Kinshasa is the capital of which country?",
+  "a": "DR Congo",
+  "w": [
+   "Burkina Faso",
+   "South Sudan",
+   "Mauritius"
+  ],
+  "fact": "Kinshasa is the capital of DR Congo.",
+  "id": "q225"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Egypt?",
+  "a": "Cairo",
+  "w": [
+   "Monrovia",
+   "Mbabane",
+   "Mogadishu"
+  ],
+  "fact": "Cairo is the capital of Egypt.",
+  "id": "q226"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Cairo is the capital of which country?",
+  "a": "Egypt",
+  "w": [
+   "Eswatini",
+   "Nigeria",
+   "Zambia"
+  ],
+  "fact": "Cairo is the capital of Egypt.",
+  "id": "q227"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Equatorial Guinea?",
+  "a": "Malabo",
+  "w": [
+   "Juba",
+   "Maputo",
+   "Lomé"
+  ],
+  "fact": "Malabo is the capital of Equatorial Guinea.",
+  "id": "q228"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Malabo is the capital of which country?",
+  "a": "Equatorial Guinea",
+  "w": [
+   "Nigeria",
+   "South Sudan",
+   "Zambia"
+  ],
+  "fact": "Malabo is the capital of Equatorial Guinea.",
+  "id": "q229"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Eritrea?",
+  "a": "Asmara",
+  "w": [
+   "Malabo",
+   "Algiers",
+   "Monrovia"
+  ],
+  "fact": "Asmara is the capital of Eritrea.",
+  "id": "q230"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Asmara is the capital of which country?",
+  "a": "Eritrea",
+  "w": [
+   "Uganda",
+   "Angola",
+   "Egypt"
+  ],
+  "fact": "Asmara is the capital of Eritrea.",
+  "id": "q231"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Eswatini?",
+  "a": "Mbabane",
+  "w": [
+   "Lomé",
+   "Rabat",
+   "Yaoundé"
+  ],
+  "fact": "Mbabane is the capital of Eswatini.",
+  "id": "q232"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Mbabane is the capital of which country?",
+  "a": "Eswatini",
+  "w": [
+   "Eritrea",
+   "Niger",
+   "South Sudan"
+  ],
+  "fact": "Mbabane is the capital of Eswatini.",
+  "id": "q233"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Ethiopia?",
+  "a": "Addis Ababa",
+  "w": [
+   "Tunis",
+   "Pretoria",
+   "Maputo"
+  ],
+  "fact": "Addis Ababa is the capital of Ethiopia.",
+  "id": "q234"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Addis Ababa is the capital of which country?",
+  "a": "Ethiopia",
+  "w": [
+   "Algeria",
+   "Nigeria",
+   "Botswana"
+  ],
+  "fact": "Addis Ababa is the capital of Ethiopia.",
+  "id": "q235"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Gabon?",
+  "a": "Libreville",
+  "w": [
+   "Maputo",
+   "Juba",
+   "Dodoma"
+  ],
+  "fact": "Libreville is the capital of Gabon.",
+  "id": "q236"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Libreville is the capital of which country?",
+  "a": "Gabon",
+  "w": [
+   "Equatorial Guinea",
+   "Morocco",
+   "Benin"
+  ],
+  "fact": "Libreville is the capital of Gabon.",
+  "id": "q237"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Gambia?",
+  "a": "Banjul",
+  "w": [
+   "Niamey",
+   "Libreville",
+   "Lusaka"
+  ],
+  "fact": "Banjul is the capital of Gambia.",
+  "id": "q238"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Banjul is the capital of which country?",
+  "a": "Gambia",
+  "w": [
+   "Algeria",
+   "Burundi",
+   "Zimbabwe"
+  ],
+  "fact": "Banjul is the capital of Gambia.",
+  "id": "q239"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Ghana?",
+  "a": "Accra",
+  "w": [
+   "Algiers",
+   "N'Djamena",
+   "Tunis"
+  ],
+  "fact": "Accra is the capital of Ghana.",
+  "id": "q240"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Accra is the capital of which country?",
+  "a": "Ghana",
+  "w": [
+   "Algeria",
+   "Angola",
+   "Mozambique"
+  ],
+  "fact": "Accra is the capital of Ghana.",
+  "id": "q241"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Guinea?",
+  "a": "Conakry",
+  "w": [
+   "Maseru",
+   "Porto-Novo",
+   "Libreville"
+  ],
+  "fact": "Conakry is the capital of Guinea.",
+  "id": "q242"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Conakry is the capital of which country?",
+  "a": "Guinea",
+  "w": [
+   "Chad",
+   "Eritrea",
+   "Zimbabwe"
+  ],
+  "fact": "Conakry is the capital of Guinea.",
+  "id": "q243"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Kenya?",
+  "a": "Nairobi",
+  "w": [
+   "Windhoek",
+   "Maputo",
+   "Port Louis"
+  ],
+  "fact": "Nairobi is the capital of Kenya.",
+  "id": "q244"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Nairobi is the capital of which country?",
+  "a": "Kenya",
+  "w": [
+   "Lesotho",
+   "Chad",
+   "Equatorial Guinea"
+  ],
+  "fact": "Nairobi is the capital of Kenya.",
+  "id": "q245"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Lesotho?",
+  "a": "Maseru",
+  "w": [
+   "Asmara",
+   "Addis Ababa",
+   "Antananarivo"
+  ],
+  "fact": "Maseru is the capital of Lesotho.",
+  "id": "q246"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Maseru is the capital of which country?",
+  "a": "Lesotho",
+  "w": [
+   "Burkina Faso",
+   "Benin",
+   "Morocco"
+  ],
+  "fact": "Maseru is the capital of Lesotho.",
+  "id": "q247"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Liberia?",
+  "a": "Monrovia",
+  "w": [
+   "Maputo",
+   "Maseru",
+   "Kampala"
+  ],
+  "fact": "Monrovia is the capital of Liberia.",
+  "id": "q248"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Monrovia is the capital of which country?",
+  "a": "Liberia",
+  "w": [
+   "Kenya",
+   "Benin",
+   "Ethiopia"
+  ],
+  "fact": "Monrovia is the capital of Liberia.",
+  "id": "q249"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Libya?",
+  "a": "Tripoli",
+  "w": [
+   "Cairo",
+   "Gaborone",
+   "Dakar"
+  ],
+  "fact": "Tripoli is the capital of Libya.",
+  "id": "q250"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Tripoli is the capital of which country?",
+  "a": "Libya",
+  "w": [
+   "Burkina Faso",
+   "Burundi",
+   "Botswana"
+  ],
+  "fact": "Tripoli is the capital of Libya.",
+  "id": "q251"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Madagascar?",
+  "a": "Antananarivo",
+  "w": [
+   "Cairo",
+   "Abuja",
+   "Luanda"
+  ],
+  "fact": "Antananarivo is the capital of Madagascar.",
+  "id": "q252"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Antananarivo is the capital of which country?",
+  "a": "Madagascar",
+  "w": [
+   "Uganda",
+   "Senegal",
+   "Algeria"
+  ],
+  "fact": "Antananarivo is the capital of Madagascar.",
+  "id": "q253"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Malawi?",
+  "a": "Lilongwe",
+  "w": [
+   "Addis Ababa",
+   "Gitega",
+   "Mogadishu"
+  ],
+  "fact": "Lilongwe is the capital of Malawi.",
+  "id": "q254"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Lilongwe is the capital of which country?",
+  "a": "Malawi",
+  "w": [
+   "Cameroon",
+   "Nigeria",
+   "Guinea"
+  ],
+  "fact": "Lilongwe is the capital of Malawi.",
+  "id": "q255"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Mali?",
+  "a": "Bamako",
+  "w": [
+   "Nairobi",
+   "Maputo",
+   "Accra"
+  ],
+  "fact": "Bamako is the capital of Mali.",
+  "id": "q256"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Bamako is the capital of which country?",
+  "a": "Mali",
+  "w": [
+   "Algeria",
+   "Botswana",
+   "Morocco"
+  ],
+  "fact": "Bamako is the capital of Mali.",
+  "id": "q257"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Mauritania?",
+  "a": "Nouakchott",
+  "w": [
+   "Gitega",
+   "Ouagadougou",
+   "N'Djamena"
+  ],
+  "fact": "Nouakchott is the capital of Mauritania.",
+  "id": "q258"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Nouakchott is the capital of which country?",
+  "a": "Mauritania",
+  "w": [
+   "Cameroon",
+   "Eswatini",
+   "Kenya"
+  ],
+  "fact": "Nouakchott is the capital of Mauritania.",
+  "id": "q259"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Mauritius?",
+  "a": "Port Louis",
+  "w": [
+   "Lilongwe",
+   "Lusaka",
+   "Conakry"
+  ],
+  "fact": "Port Louis is the capital of Mauritius.",
+  "id": "q260"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Port Louis is the capital of which country?",
+  "a": "Mauritius",
+  "w": [
+   "Niger",
+   "Botswana",
+   "Nigeria"
+  ],
+  "fact": "Port Louis is the capital of Mauritius.",
+  "id": "q261"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Morocco?",
+  "a": "Rabat",
+  "w": [
+   "N'Djamena",
+   "Abuja",
+   "Antananarivo"
+  ],
+  "fact": "Rabat is the capital of Morocco.",
+  "id": "q262"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Rabat is the capital of which country?",
+  "a": "Morocco",
+  "w": [
+   "Botswana",
+   "DR Congo",
+   "Lesotho"
+  ],
+  "fact": "Rabat is the capital of Morocco.",
+  "id": "q263"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Mozambique?",
+  "a": "Maputo",
+  "w": [
+   "Windhoek",
+   "Lilongwe",
+   "Freetown"
+  ],
+  "fact": "Maputo is the capital of Mozambique.",
+  "id": "q264"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Maputo is the capital of which country?",
+  "a": "Mozambique",
+  "w": [
+   "Liberia",
+   "Zimbabwe",
+   "Kenya"
+  ],
+  "fact": "Maputo is the capital of Mozambique.",
+  "id": "q265"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Namibia?",
+  "a": "Windhoek",
+  "w": [
+   "Conakry",
+   "Cairo",
+   "Abuja"
+  ],
+  "fact": "Windhoek is the capital of Namibia.",
+  "id": "q266"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Windhoek is the capital of which country?",
+  "a": "Namibia",
+  "w": [
+   "Eritrea",
+   "Eswatini",
+   "Nigeria"
+  ],
+  "fact": "Windhoek is the capital of Namibia.",
+  "id": "q267"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Niger?",
+  "a": "Niamey",
+  "w": [
+   "Gitega",
+   "Antananarivo",
+   "Port Louis"
+  ],
+  "fact": "Niamey is the capital of Niger.",
+  "id": "q268"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Niamey is the capital of which country?",
+  "a": "Niger",
+  "w": [
+   "Botswana",
+   "Burkina Faso",
+   "Morocco"
+  ],
+  "fact": "Niamey is the capital of Niger.",
+  "id": "q269"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Nigeria?",
+  "a": "Abuja",
+  "w": [
+   "Banjul",
+   "Gaborone",
+   "Nairobi"
+  ],
+  "fact": "Abuja is the capital of Nigeria.",
+  "id": "q270"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Abuja is the capital of which country?",
+  "a": "Nigeria",
+  "w": [
+   "Mozambique",
+   "Rwanda",
+   "DR Congo"
+  ],
+  "fact": "Abuja is the capital of Nigeria.",
+  "id": "q271"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Rwanda?",
+  "a": "Kigali",
+  "w": [
+   "Kinshasa",
+   "N'Djamena",
+   "Harare"
+  ],
+  "fact": "Kigali is the capital of Rwanda.",
+  "id": "q272"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Kigali is the capital of which country?",
+  "a": "Rwanda",
+  "w": [
+   "Eritrea",
+   "Guinea",
+   "Burkina Faso"
+  ],
+  "fact": "Kigali is the capital of Rwanda.",
+  "id": "q273"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Senegal?",
+  "a": "Dakar",
+  "w": [
+   "N'Djamena",
+   "Mogadishu",
+   "Luanda"
+  ],
+  "fact": "Dakar is the capital of Senegal.",
+  "id": "q274"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Dakar is the capital of which country?",
+  "a": "Senegal",
+  "w": [
+   "Togo",
+   "Algeria",
+   "Chad"
+  ],
+  "fact": "Dakar is the capital of Senegal.",
+  "id": "q275"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Sierra Leone?",
+  "a": "Freetown",
+  "w": [
+   "Banjul",
+   "Luanda",
+   "Malabo"
+  ],
+  "fact": "Freetown is the capital of Sierra Leone.",
+  "id": "q276"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Freetown is the capital of which country?",
+  "a": "Sierra Leone",
+  "w": [
+   "Mozambique",
+   "South Africa",
+   "Tanzania"
+  ],
+  "fact": "Freetown is the capital of Sierra Leone.",
+  "id": "q277"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Somalia?",
+  "a": "Mogadishu",
+  "w": [
+   "Algiers",
+   "Mbabane",
+   "Libreville"
+  ],
+  "fact": "Mogadishu is the capital of Somalia.",
+  "id": "q278"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Mogadishu is the capital of which country?",
+  "a": "Somalia",
+  "w": [
+   "Tanzania",
+   "Cameroon",
+   "Angola"
+  ],
+  "fact": "Mogadishu is the capital of Somalia.",
+  "id": "q279"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of South Africa?",
+  "a": "Pretoria",
+  "w": [
+   "Addis Ababa",
+   "Windhoek",
+   "Asmara"
+  ],
+  "fact": "Pretoria is the capital of South Africa.",
+  "id": "q280"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Pretoria is the capital of which country?",
+  "a": "South Africa",
+  "w": [
+   "Chad",
+   "Liberia",
+   "Senegal"
+  ],
+  "fact": "Pretoria is the capital of South Africa.",
+  "id": "q281"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of South Sudan?",
+  "a": "Juba",
+  "w": [
+   "Gitega",
+   "Libreville",
+   "Ouagadougou"
+  ],
+  "fact": "Juba is the capital of South Sudan.",
+  "id": "q282"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Juba is the capital of which country?",
+  "a": "South Sudan",
+  "w": [
+   "Gabon",
+   "Uganda",
+   "Guinea"
+  ],
+  "fact": "Juba is the capital of South Sudan.",
+  "id": "q283"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Sudan?",
+  "a": "Khartoum",
+  "w": [
+   "N'Djamena",
+   "Kigali",
+   "Mogadishu"
+  ],
+  "fact": "Khartoum is the capital of Sudan.",
+  "id": "q284"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Khartoum is the capital of which country?",
+  "a": "Sudan",
+  "w": [
+   "Liberia",
+   "Morocco",
+   "Egypt"
+  ],
+  "fact": "Khartoum is the capital of Sudan.",
+  "id": "q285"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Tanzania?",
+  "a": "Dodoma",
+  "w": [
+   "Mogadishu",
+   "Algiers",
+   "Luanda"
+  ],
+  "fact": "Dodoma is the capital of Tanzania.",
+  "id": "q286"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Dodoma is the capital of which country?",
+  "a": "Tanzania",
+  "w": [
+   "Algeria",
+   "Mauritius",
+   "Guinea"
+  ],
+  "fact": "Dodoma is the capital of Tanzania.",
+  "id": "q287"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Togo?",
+  "a": "Lomé",
+  "w": [
+   "Algiers",
+   "Khartoum",
+   "Bamako"
+  ],
+  "fact": "Lomé is the capital of Togo.",
+  "id": "q288"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "hard",
+  "q": "Lomé is the capital of which country?",
+  "a": "Togo",
+  "w": [
+   "Algeria",
+   "DR Congo",
+   "Kenya"
+  ],
+  "fact": "Lomé is the capital of Togo.",
+  "id": "q289"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Tunisia?",
+  "a": "Tunis",
+  "w": [
+   "Kampala",
+   "Algiers",
+   "Pretoria"
+  ],
+  "fact": "Tunis is the capital of Tunisia.",
+  "id": "q290"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Tunis is the capital of which country?",
+  "a": "Tunisia",
+  "w": [
+   "Chad",
+   "Cameroon",
+   "Egypt"
+  ],
+  "fact": "Tunis is the capital of Tunisia.",
+  "id": "q291"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Uganda?",
+  "a": "Kampala",
+  "w": [
+   "Mogadishu",
+   "Porto-Novo",
+   "Port Louis"
+  ],
+  "fact": "Kampala is the capital of Uganda.",
+  "id": "q292"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Kampala is the capital of which country?",
+  "a": "Uganda",
+  "w": [
+   "South Africa",
+   "Botswana",
+   "Mozambique"
+  ],
+  "fact": "Kampala is the capital of Uganda.",
+  "id": "q293"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Zambia?",
+  "a": "Lusaka",
+  "w": [
+   "Kinshasa",
+   "Harare",
+   "Tripoli"
+  ],
+  "fact": "Lusaka is the capital of Zambia.",
+  "id": "q294"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Lusaka is the capital of which country?",
+  "a": "Zambia",
+  "w": [
+   "Burundi",
+   "Mozambique",
+   "Madagascar"
+  ],
+  "fact": "Lusaka is the capital of Zambia.",
+  "id": "q295"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Zimbabwe?",
+  "a": "Harare",
+  "w": [
+   "Maseru",
+   "Yaoundé",
+   "Dodoma"
+  ],
+  "fact": "Harare is the capital of Zimbabwe.",
+  "id": "q296"
+ },
+ {
+  "cat": "African",
+  "sub": "Countries & Capitals",
+  "diff": "medium",
+  "q": "Harare is the capital of which country?",
+  "a": "Zimbabwe",
+  "w": [
+   "Namibia",
+   "Algeria",
+   "Uganda"
+  ],
+  "fact": "Harare is the capital of Zimbabwe.",
+  "id": "q297"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of France?",
+  "a": "Paris",
+  "w": [
+   "Hanoi",
+   "Lisbon",
+   "Ottawa"
+  ],
+  "fact": "Paris is the capital of France.",
+  "id": "q298"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Germany?",
+  "a": "Berlin",
+  "w": [
+   "London",
+   "Dublin",
+   "Havana"
+  ],
+  "fact": "Berlin is the capital of Germany.",
+  "id": "q299"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Italy?",
+  "a": "Rome",
+  "w": [
+   "Helsinki",
+   "Athens",
+   "Bern"
+  ],
+  "fact": "Rome is the capital of Italy.",
+  "id": "q300"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Spain?",
+  "a": "Madrid",
+  "w": [
+   "Paris",
+   "Stockholm",
+   "Ankara"
+  ],
+  "fact": "Madrid is the capital of Spain.",
+  "id": "q301"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Portugal?",
+  "a": "Lisbon",
+  "w": [
+   "Bogotá",
+   "Paris",
+   "Warsaw"
+  ],
+  "fact": "Lisbon is the capital of Portugal.",
+  "id": "q302"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of United Kingdom?",
+  "a": "London",
+  "w": [
+   "Wellington",
+   "Islamabad",
+   "Rome"
+  ],
+  "fact": "London is the capital of United Kingdom.",
+  "id": "q303"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Ireland?",
+  "a": "Dublin",
+  "w": [
+   "Rome",
+   "Wellington",
+   "Copenhagen"
+  ],
+  "fact": "Dublin is the capital of Ireland.",
+  "id": "q304"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Netherlands?",
+  "a": "Amsterdam",
+  "w": [
+   "Beijing",
+   "Bogotá",
+   "Vienna"
+  ],
+  "fact": "Amsterdam is the capital of Netherlands.",
+  "id": "q305"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Belgium?",
+  "a": "Brussels",
+  "w": [
+   "Amsterdam",
+   "Rome",
+   "Tokyo"
+  ],
+  "fact": "Brussels is the capital of Belgium.",
+  "id": "q306"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Switzerland?",
+  "a": "Bern",
+  "w": [
+   "Stockholm",
+   "Paris",
+   "Berlin"
+  ],
+  "fact": "Bern is the capital of Switzerland.",
+  "id": "q307"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Austria?",
+  "a": "Vienna",
+  "w": [
+   "Tehran",
+   "Bangkok",
+   "Mexico City"
+  ],
+  "fact": "Vienna is the capital of Austria.",
+  "id": "q308"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Poland?",
+  "a": "Warsaw",
+  "w": [
+   "Dublin",
+   "Lima",
+   "Bangkok"
+  ],
+  "fact": "Warsaw is the capital of Poland.",
+  "id": "q309"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Greece?",
+  "a": "Athens",
+  "w": [
+   "Lisbon",
+   "Rome",
+   "Stockholm"
+  ],
+  "fact": "Athens is the capital of Greece.",
+  "id": "q310"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Sweden?",
+  "a": "Stockholm",
+  "w": [
+   "Washington DC",
+   "Paris",
+   "Riyadh"
+  ],
+  "fact": "Stockholm is the capital of Sweden.",
+  "id": "q311"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Norway?",
+  "a": "Oslo",
+  "w": [
+   "New Delhi",
+   "Havana",
+   "Brussels"
+  ],
+  "fact": "Oslo is the capital of Norway.",
+  "id": "q312"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Finland?",
+  "a": "Helsinki",
+  "w": [
+   "Tokyo",
+   "Hanoi",
+   "Islamabad"
+  ],
+  "fact": "Helsinki is the capital of Finland.",
+  "id": "q313"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Denmark?",
+  "a": "Copenhagen",
+  "w": [
+   "Bangkok",
+   "Oslo",
+   "Ottawa"
+  ],
+  "fact": "Copenhagen is the capital of Denmark.",
+  "id": "q314"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Russia?",
+  "a": "Moscow",
+  "w": [
+   "Madrid",
+   "Wellington",
+   "Bangkok"
+  ],
+  "fact": "Moscow is the capital of Russia.",
+  "id": "q315"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Turkey?",
+  "a": "Ankara",
+  "w": [
+   "Seoul",
+   "Brussels",
+   "Washington DC"
+  ],
+  "fact": "Ankara is the capital of Turkey.",
+  "id": "q316"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of Japan?",
+  "a": "Tokyo",
+  "w": [
+   "Madrid",
+   "Washington DC",
+   "Bern"
+  ],
+  "fact": "Tokyo is the capital of Japan.",
+  "id": "q317"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of China?",
+  "a": "Beijing",
+  "w": [
+   "Stockholm",
+   "Paris",
+   "Oslo"
+  ],
+  "fact": "Beijing is the capital of China.",
+  "id": "q318"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of India?",
+  "a": "New Delhi",
+  "w": [
+   "Warsaw",
+   "Rome",
+   "Bangkok"
+  ],
+  "fact": "New Delhi is the capital of India.",
+  "id": "q319"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Thailand?",
+  "a": "Bangkok",
+  "w": [
+   "Amsterdam",
+   "Oslo",
+   "Buenos Aires"
+  ],
+  "fact": "Bangkok is the capital of Thailand.",
+  "id": "q320"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Vietnam?",
+  "a": "Hanoi",
+  "w": [
+   "Helsinki",
+   "Warsaw",
+   "Ottawa"
+  ],
+  "fact": "Hanoi is the capital of Vietnam.",
+  "id": "q321"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Indonesia?",
+  "a": "Jakarta",
+  "w": [
+   "Berlin",
+   "Washington DC",
+   "Buenos Aires"
+  ],
+  "fact": "Jakarta is the capital of Indonesia.",
+  "id": "q322"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of South Korea?",
+  "a": "Seoul",
+  "w": [
+   "Paris",
+   "Madrid",
+   "Riyadh"
+  ],
+  "fact": "Seoul is the capital of South Korea.",
+  "id": "q323"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Australia?",
+  "a": "Canberra",
+  "w": [
+   "Rome",
+   "Lisbon",
+   "Stockholm"
+  ],
+  "fact": "Canberra is the capital of Australia.",
+  "id": "q324"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "hard",
+  "q": "What is the capital of New Zealand?",
+  "a": "Wellington",
+  "w": [
+   "Beijing",
+   "New Delhi",
+   "London"
+  ],
+  "fact": "Wellington is the capital of New Zealand.",
+  "id": "q325"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Canada?",
+  "a": "Ottawa",
+  "w": [
+   "Athens",
+   "Paris",
+   "Buenos Aires"
+  ],
+  "fact": "Ottawa is the capital of Canada.",
+  "id": "q326"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "easy",
+  "q": "What is the capital of USA?",
+  "a": "Washington DC",
+  "w": [
+   "Paris",
+   "Brussels",
+   "Lisbon"
+  ],
+  "fact": "Washington DC is the capital of USA.",
+  "id": "q327"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Mexico?",
+  "a": "Mexico City",
+  "w": [
+   "Brasília",
+   "Buenos Aires",
+   "Brussels"
+  ],
+  "fact": "Mexico City is the capital of Mexico.",
+  "id": "q328"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Brazil?",
+  "a": "Brasília",
+  "w": [
+   "Havana",
+   "Ankara",
+   "Riyadh"
+  ],
+  "fact": "Brasília is the capital of Brazil.",
+  "id": "q329"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Argentina?",
+  "a": "Buenos Aires",
+  "w": [
+   "Washington DC",
+   "Tehran",
+   "Riyadh"
+  ],
+  "fact": "Buenos Aires is the capital of Argentina.",
+  "id": "q330"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Chile?",
+  "a": "Santiago",
+  "w": [
+   "Warsaw",
+   "Stockholm",
+   "Canberra"
+  ],
+  "fact": "Santiago is the capital of Chile.",
+  "id": "q331"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Peru?",
+  "a": "Lima",
+  "w": [
+   "Islamabad",
+   "Tokyo",
+   "Jakarta"
+  ],
+  "fact": "Lima is the capital of Peru.",
+  "id": "q332"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Colombia?",
+  "a": "Bogotá",
+  "w": [
+   "Stockholm",
+   "Vienna",
+   "Berlin"
+  ],
+  "fact": "Bogotá is the capital of Colombia.",
+  "id": "q333"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Cuba?",
+  "a": "Havana",
+  "w": [
+   "Dublin",
+   "Mexico City",
+   "Bern"
+  ],
+  "fact": "Havana is the capital of Cuba.",
+  "id": "q334"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Saudi Arabia?",
+  "a": "Riyadh",
+  "w": [
+   "Vienna",
+   "Oslo",
+   "London"
+  ],
+  "fact": "Riyadh is the capital of Saudi Arabia.",
+  "id": "q335"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "medium",
+  "q": "What is the capital of Iran?",
+  "a": "Tehran",
+  "w": [
+   "Madrid",
+   "Vienna",
+   "Lisbon"
+  ],
+  "fact": "Tehran is the capital of Iran.",
+  "id": "q336"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Capitals",
+  "diff": "hard",
+  "q": "What is the capital of Pakistan?",
+  "a": "Islamabad",
+  "w": [
+   "Jakarta",
+   "New Delhi",
+   "Athens"
+  ],
+  "fact": "Islamabad is the capital of Pakistan.",
+  "id": "q337"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Hydrogen?",
+  "a": "H",
+  "w": [
+   "N",
+   "Al",
+   "K"
+  ],
+  "fact": "H stands for Hydrogen.",
+  "id": "q338"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Helium?",
+  "a": "He",
+  "w": [
+   "O",
+   "Cu",
+   "Al"
+  ],
+  "fact": "He stands for Helium.",
+  "id": "q339"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Carbon?",
+  "a": "C",
+  "w": [
+   "Mg",
+   "Al",
+   "Ca"
+  ],
+  "fact": "C stands for Carbon.",
+  "id": "q340"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Nitrogen?",
+  "a": "N",
+  "w": [
+   "H",
+   "Ca",
+   "He"
+  ],
+  "fact": "N stands for Nitrogen.",
+  "id": "q341"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Oxygen?",
+  "a": "O",
+  "w": [
+   "H",
+   "He",
+   "Ar"
+  ],
+  "fact": "O stands for Oxygen.",
+  "id": "q342"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Sodium?",
+  "a": "Na",
+  "w": [
+   "Cu",
+   "Zn",
+   "H"
+  ],
+  "fact": "Na stands for Sodium.",
+  "id": "q343"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Magnesium?",
+  "a": "Mg",
+  "w": [
+   "C",
+   "Ne",
+   "Al"
+  ],
+  "fact": "Mg stands for Magnesium.",
+  "id": "q344"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Aluminium?",
+  "a": "Al",
+  "w": [
+   "Cl",
+   "Ag",
+   "Ca"
+  ],
+  "fact": "Al stands for Aluminium.",
+  "id": "q345"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Silicon?",
+  "a": "Si",
+  "w": [
+   "Ca",
+   "K",
+   "Na"
+  ],
+  "fact": "Si stands for Silicon.",
+  "id": "q346"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Phosphorus?",
+  "a": "P",
+  "w": [
+   "Zn",
+   "C",
+   "Mg"
+  ],
+  "fact": "P stands for Phosphorus.",
+  "id": "q347"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Sulfur?",
+  "a": "S",
+  "w": [
+   "K",
+   "Ne",
+   "Al"
+  ],
+  "fact": "S stands for Sulfur.",
+  "id": "q348"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Chlorine?",
+  "a": "Cl",
+  "w": [
+   "Ag",
+   "Sn",
+   "H"
+  ],
+  "fact": "Cl stands for Chlorine.",
+  "id": "q349"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Potassium?",
+  "a": "K",
+  "w": [
+   "N",
+   "Cl",
+   "Mg"
+  ],
+  "fact": "K stands for Potassium.",
+  "id": "q350"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Calcium?",
+  "a": "Ca",
+  "w": [
+   "H",
+   "He",
+   "Cl"
+  ],
+  "fact": "Ca stands for Calcium.",
+  "id": "q351"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Iron?",
+  "a": "Fe",
+  "w": [
+   "N",
+   "Pb",
+   "K"
+  ],
+  "fact": "Fe stands for Iron.",
+  "id": "q352"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Copper?",
+  "a": "Cu",
+  "w": [
+   "H",
+   "He",
+   "O"
+  ],
+  "fact": "Cu stands for Copper.",
+  "id": "q353"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Zinc?",
+  "a": "Zn",
+  "w": [
+   "Mg",
+   "Fe",
+   "Sn"
+  ],
+  "fact": "Zn stands for Zinc.",
+  "id": "q354"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Silver?",
+  "a": "Ag",
+  "w": [
+   "Pb",
+   "H",
+   "Fe"
+  ],
+  "fact": "Ag stands for Silver.",
+  "id": "q355"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Gold?",
+  "a": "Au",
+  "w": [
+   "Sn",
+   "N",
+   "Na"
+  ],
+  "fact": "Au stands for Gold.",
+  "id": "q356"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Mercury?",
+  "a": "Hg",
+  "w": [
+   "Al",
+   "H",
+   "Cl"
+  ],
+  "fact": "Hg stands for Mercury.",
+  "id": "q357"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Lead?",
+  "a": "Pb",
+  "w": [
+   "H",
+   "P",
+   "Ag"
+  ],
+  "fact": "Pb stands for Lead.",
+  "id": "q358"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "hard",
+  "q": "What is the chemical symbol for Tin?",
+  "a": "Sn",
+  "w": [
+   "Ca",
+   "O",
+   "Zn"
+  ],
+  "fact": "Sn stands for Tin.",
+  "id": "q359"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Neon?",
+  "a": "Ne",
+  "w": [
+   "Ag",
+   "K",
+   "Na"
+  ],
+  "fact": "Ne stands for Neon.",
+  "id": "q360"
+ },
+ {
+  "cat": "Worldwide",
+  "sub": "Science",
+  "diff": "medium",
+  "q": "What is the chemical symbol for Argon?",
+  "a": "Ar",
+  "w": [
+   "Cl",
+   "Mg",
+   "Zn"
+  ],
+  "fact": "Ar stands for Argon.",
+  "id": "q361"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Turkana County?",
+  "a": "Lodwar",
+  "w": [
+   "Mbale",
+   "Kitale",
+   "Maralal"
+  ],
+  "fact": "Lodwar is the headquarters of Turkana County.",
+  "id": "q362"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of West Pokot County?",
+  "a": "Kapenguria",
+  "w": [
+   "Hola",
+   "Mbale",
+   "Rumuruti"
+  ],
+  "fact": "Kapenguria is the headquarters of West Pokot County.",
+  "id": "q363"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Samburu County?",
+  "a": "Maralal",
+  "w": [
+   "Mbale",
+   "Iten",
+   "Kabarnet"
+  ],
+  "fact": "Maralal is the headquarters of Samburu County.",
+  "id": "q364"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Trans Nzoia County?",
+  "a": "Kitale",
+  "w": [
+   "Lodwar",
+   "Eldoret",
+   "Mbale"
+  ],
+  "fact": "Kitale is the headquarters of Trans Nzoia County.",
+  "id": "q365"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Uasin Gishu County?",
+  "a": "Eldoret",
+  "w": [
+   "Maralal",
+   "Hola",
+   "Iten"
+  ],
+  "fact": "Eldoret is the headquarters of Uasin Gishu County.",
+  "id": "q366"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Nandi County?",
+  "a": "Kapsabet",
+  "w": [
+   "Hola",
+   "Maralal",
+   "Kapenguria"
+  ],
+  "fact": "Kapsabet is the headquarters of Nandi County.",
+  "id": "q367"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Baringo County?",
+  "a": "Kabarnet",
+  "w": [
+   "Mbale",
+   "Kitale",
+   "Eldoret"
+  ],
+  "fact": "Kabarnet is the headquarters of Baringo County.",
+  "id": "q368"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Laikipia County?",
+  "a": "Rumuruti",
+  "w": [
+   "Kapenguria",
+   "Lodwar",
+   "Kapsabet"
+  ],
+  "fact": "Rumuruti is the headquarters of Laikipia County.",
+  "id": "q369"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Vihiga County?",
+  "a": "Mbale",
+  "w": [
+   "Iten",
+   "Hola",
+   "Kitale"
+  ],
+  "fact": "Mbale is the headquarters of Vihiga County.",
+  "id": "q370"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Tana River County?",
+  "a": "Hola",
+  "w": [
+   "Eldoret",
+   "Mbale",
+   "Rumuruti"
+  ],
+  "fact": "Hola is the headquarters of Tana River County.",
+  "id": "q371"
+ },
+ {
+  "cat": "Kenyan",
+  "sub": "Geography",
+  "diff": "hard",
+  "q": "What is the county headquarters of Elgeyo-Marakwet County?",
+  "a": "Iten",
+  "w": [
+   "Lodwar",
+   "Mbale",
+   "Kapenguria"
+  ],
+  "fact": "Iten is the headquarters of Elgeyo-Marakwet County.",
+  "id": "q372"
+ }
+]
