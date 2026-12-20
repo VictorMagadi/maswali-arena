@@ -425,6 +425,7 @@ io.on('connection', sock => {
     for (const p of room.players.values()) { p.eliminated = false; p.team = null; }
     broadcast(room);
   });
+  on('closeRoom', () => { if (!isHost()) return; clearTimer(room); io.to(room.code).emit('closed'); rooms.delete(room.code); room = null; });
   on('leave', () => { if (room && me) { me.connected = false; broadcast(room); room.players.delete(me.key); broadcast(room); room = null; } });
 
   sock.on('disconnect', () => {

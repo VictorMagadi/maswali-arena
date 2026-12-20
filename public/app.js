@@ -33,6 +33,7 @@ sock.on('connect', () => {
 });
 sock.on('view', v => { V = v; endsAt = Date.now() + v.left; onView(); render(); });
 sock.on('toast', toast);
+sock.on('closed', () => { sess = null; L.set('sess', null); V = null; toast('The host closed the room'); render(); });
 sock.on('kicked', () => { sess = null; L.set('sess', null); V = null; toast('You were removed by the host'); render(); });
 sock.on('react', ({ name, e }) => {
   const d = document.createElement('div'); d.className = 'fl'; d.style.left = (8 + Math.random() * 80) + '%'; d.innerHTML = e + '<small>' + esc(name) + '</small>'; $('#react').appendChild(d); setTimeout(() => d.remove(), 2700); sfx.pop();
@@ -72,7 +73,7 @@ function playersBox() {
 }
 function lobby() {
   const link = location.origin + '/?join=' + V.code, s = V.settings;
-  let h = `<div class="card c"><label>Room code</label><div class="big">${V.code}</div><p class="mut" style="word-break:break-all">${esc(link)}</p>`;
+  let h = `<div class="card c"><label>Room code</label><div class="big">${[...V.code].map(c => `<b>${c}</b>`).join('')}</div><p class="mut" style="word-break:break-all">${esc(link)}</p>`;
   if (isHost()) h += `<div class="row"><button class="btn dark sm" data-act="copy">📋 Copy link</button><button class="btn dark sm" data-act="shareLink">📤 Share</button></div>`;
   h += `</div><div class="card"><h3>Players (${V.players.length})</h3>${playersBox()}</div>`;
   if (isHost()) {
@@ -82,7 +83,7 @@ function lobby() {
     <div class="row"><div><label>Difficulty</label><select data-set="diff">${['any', 'easy', 'medium', 'hard'].map(d => `<option value="${d}" ${s.diff === d ? 'selected' : ''}>${d[0].toUpperCase() + d.slice(1)}${d === 'any' ? ' (mixed)' : ''}</option>`).join('')}</select></div>
     <div><label>Questions</label><select data-set="count">${[5, 10, 15, 20, 30].map(n => `<option ${s.count === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
     <div><label>Seconds</label><select data-set="time" ${s.mode === 'quick' ? 'disabled' : ''}>${[10, 15, 20, 30, 45].map(n => `<option ${s.time === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div></div></div>
-    <button class="btn red" data-act="start">▶ Start game</button>`;
+    <button class="btn red" data-act="start">▶ Start game</button><p class="c"><button class="btn dark sm" data-act="closeRoom">🏠 Close room</button></p>`;
   } else {
     h += `<div class="banner">Waiting for the host to start…<br><small class="mut">${s.cats.join(', ')} · ${MODES[s.mode][0]} · ${s.count} questions</small></div><button class="btn dark" data-act="challengeOpen">⚔️ Challenge the group</button><p class="c"><button class="btn dark sm" data-act="leave">Leave room</button></p>`;
   }
@@ -141,6 +142,7 @@ function final(ch) {
   if (!ch) {
     h += `<div class="ctl">${isHost() ? '<button class="btn" data-act="again">🔄 Play again</button>' : '<button class="btn" data-act="againWait">🔄 Play again</button>'}<button class="btn dark" data-act="share">📤 Share results</button></div>`;
     if (!isHost()) h += `<button class="btn dark" data-act="challengeOpen">⚔️ Challenge the group</button>`;
+    h += `<button class="btn dark" data-act="${isHost() ? 'closeRoom' : 'leave'}">🏠 Back to home</button>`;
   }
   return h;
 }
@@ -189,6 +191,7 @@ const acts = {
     if (code.length !== 5 || !name) return toast('Enter the 5-letter code and a nickname');
     emit('join', { code, name, deviceId }, r => { if (!r.ok) return toast(r.error); L.set('name', r.name); sess = { code: r.code, name: r.name }; L.set('sess', sess); });
   },
+  closeRoom() { if (!confirm('Close this room and go home?')) return; emit('closeRoom'); sess = null; L.set('sess', null); V = null; render(); },
   leave() { emit('leave'); sess = null; L.set('sess', null); V = null; render(); },
   start() { emit('start', {}, r => !r.ok && toast(r.error || 'Cannot start')); },
   answer(e) { const i = +e.dataset.i; V.choice = i; render(); emit('answer', { i }); },
