@@ -5206,5 +5206,2021 @@
   ],
   "fact": "Iten is the headquarters of Elgeyo-Marakwet County.",
   "id": "q372"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Football",
+  "diff": "easy",
+  "q": "Which country has won the most men's FIFA World Cups?",
+  "a": "Brazil",
+  "w": [
+   "Germany",
+   "Italy",
+   "Argentina"
+  ],
+  "fact": "Brazil has won it five times.",
+  "id": "x1"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Football",
+  "diff": "easy",
+  "q": "Which club is nicknamed the Red Devils?",
+  "a": "Manchester United",
+  "w": [
+   "Liverpool",
+   "Arsenal",
+   "Bayern Munich"
+  ],
+  "fact": "They play at Old Trafford.",
+  "id": "x2"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Football",
+  "diff": "medium",
+  "q": "Who has won the most Ballon d'Or awards?",
+  "a": "Lionel Messi",
+  "w": [
+   "Cristiano Ronaldo",
+   "Michel Platini",
+   "Johan Cruyff"
+  ],
+  "fact": "Messi won his eighth in 2023.",
+  "id": "x3"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Football",
+  "diff": "medium",
+  "q": "Which African country reached the 2022 World Cup semi-finals?",
+  "a": "Morocco",
+  "w": [
+   "Senegal",
+   "Cameroon",
+   "Ghana"
+  ],
+  "fact": "Morocco was the first African team to get that far.",
+  "id": "x4"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Football",
+  "diff": "medium",
+  "q": "Which Egyptian star plays for Liverpool and is nicknamed the Egyptian King?",
+  "a": "Mohamed Salah",
+  "w": [
+   "Sadio Mane",
+   "Riyad Mahrez",
+   "Victor Osimhen"
+  ],
+  "fact": "He joined Liverpool in 2017.",
+  "id": "x5"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Football",
+  "diff": "hard",
+  "q": "Which country hosted the first Africa Cup of Nations in 1957?",
+  "a": "Sudan",
+  "w": [
+   "Egypt",
+   "Ghana",
+   "Nigeria"
+  ],
+  "fact": "Only three teams played in it.",
+  "id": "x6"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Football",
+  "diff": "hard",
+  "q": "Who scored the \"Hand of God\" goal in 1986?",
+  "a": "Diego Maradona",
+  "w": [
+   "Pele",
+   "Zinedine Zidane",
+   "Gary Lineker"
+  ],
+  "fact": "He scored it against England.",
+  "id": "x7"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "easy",
+  "q": "How many rings are on the Olympic flag?",
+  "a": "5",
+  "w": [
+   "4",
+   "6",
+   "7"
+  ],
+  "fact": "They represent the five inhabited continents.",
+  "id": "x8"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "easy",
+  "q": "In which sport do you score a touchdown?",
+  "a": "American football",
+  "w": [
+   "Basketball",
+   "Cricket",
+   "Golf"
+  ],
+  "fact": "A touchdown is worth six points.",
+  "id": "x9"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "medium",
+  "q": "How long is a marathon?",
+  "a": "42.195 km",
+  "w": [
+   "40 km",
+   "45 km",
+   "21 km"
+  ],
+  "fact": "The distance was set at the 1908 London Olympics.",
+  "id": "x10"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "medium",
+  "q": "Which country dominates Olympic and world marathon running?",
+  "a": "Kenya and Ethiopia",
+  "w": [
+   "Japan",
+   "Brazil",
+   "Canada"
+  ],
+  "fact": "Eastern African runners hold most top times.",
+  "id": "x11"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "medium",
+  "q": "Which sport uses a shuttlecock?",
+  "a": "Badminton",
+  "w": [
+   "Tennis",
+   "Squash",
+   "Table tennis"
+  ],
+  "fact": "Feathered shuttlecocks fly over a 1.55 m net.",
+  "id": "x12"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "medium",
+  "q": "Who is the Jamaican sprinter nicknamed Lightning Bolt?",
+  "a": "Usain Bolt",
+  "w": [
+   "Asafa Powell",
+   "Yohan Blake",
+   "Shelly-Ann Fraser-Pryce"
+  ],
+  "fact": "He won eight Olympic gold medals.",
+  "id": "x13"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "hard",
+  "q": "Which sport is played at Wimbledon?",
+  "a": "Tennis",
+  "w": [
+   "Cricket",
+   "Golf",
+   "Rugby"
+  ],
+  "fact": "It is played on grass courts.",
+  "id": "x14"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "hard",
+  "q": "How many players are on a basketball court per team?",
+  "a": "5",
+  "w": [
+   "6",
+   "7",
+   "4"
+  ],
+  "fact": "A team has five players on the court at once.",
+  "id": "x15"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "hard",
+  "q": "Which boxer was known as The Greatest?",
+  "a": "Muhammad Ali",
+  "w": [
+   "Mike Tyson",
+   "Joe Frazier",
+   "George Foreman"
+  ],
+  "fact": "He won the 1974 Rumble in the Jungle in Kinshasa.",
+  "id": "x16"
+ },
+ {
+  "cat": "Sports",
+  "sub": "Athletics & Other",
+  "diff": "easy",
+  "q": "Which sport has a \"hole in one\"?",
+  "a": "Golf",
+  "w": [
+   "Tennis",
+   "Snooker",
+   "Bowling"
+  ],
+  "fact": "It means sinking the ball from the tee in one stroke.",
+  "id": "x17"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "easy",
+  "q": "How many days are in a week?",
+  "a": "7",
+  "w": [
+   "5",
+   "6",
+   "8"
+  ],
+  "fact": "The seven-day week dates back to ancient Babylon.",
+  "id": "x18"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "easy",
+  "q": "What colour do you get by mixing blue and yellow?",
+  "a": "Green",
+  "w": [
+   "Purple",
+   "Orange",
+   "Brown"
+  ],
+  "fact": "Both are primary colours.",
+  "id": "x19"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "easy",
+  "q": "How many hours are in a day?",
+  "a": "24",
+  "w": [
+   "12",
+   "48",
+   "36"
+  ],
+  "fact": "Earth rotates once about every 24 hours.",
+  "id": "x20"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "easy",
+  "q": "Which month has the fewest days?",
+  "a": "February",
+  "w": [
+   "April",
+   "June",
+   "September"
+  ],
+  "fact": "It has 28 days, or 29 in a leap year.",
+  "id": "x21"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "easy",
+  "q": "How many sides does a hexagon have?",
+  "a": "6",
+  "w": [
+   "5",
+   "7",
+   "8"
+  ],
+  "fact": "Honeycomb cells are hexagons.",
+  "id": "x22"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "medium",
+  "q": "What is the largest planet in our solar system?",
+  "a": "Jupiter",
+  "w": [
+   "Saturn",
+   "Neptune",
+   "Earth"
+  ],
+  "fact": "Its Great Red Spot is a storm bigger than Earth.",
+  "id": "x23"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "medium",
+  "q": "Which metal is liquid at room temperature?",
+  "a": "Mercury",
+  "w": [
+   "Iron",
+   "Lead",
+   "Copper"
+  ],
+  "fact": "It is also called quicksilver.",
+  "id": "x24"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "medium",
+  "q": "How many bones does an adult human have?",
+  "a": "206",
+  "w": [
+   "150",
+   "300",
+   "180"
+  ],
+  "fact": "Babies are born with around 270 bones.",
+  "id": "x25"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "medium",
+  "q": "What is the longest river in the world by most measures?",
+  "a": "Nile",
+  "w": [
+   "Amazon",
+   "Yangtze",
+   "Mississippi"
+  ],
+  "fact": "Some measurements put the Amazon slightly longer.",
+  "id": "x26"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "medium",
+  "q": "What is the national language of Brazil?",
+  "a": "Portuguese",
+  "w": [
+   "Spanish",
+   "English",
+   "French"
+  ],
+  "fact": "Brazil was colonised by Portugal.",
+  "id": "x27"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "hard",
+  "q": "Which is the only continent with no permanent population?",
+  "a": "Antarctica",
+  "w": [
+   "Australia",
+   "Europe",
+   "Greenland"
+  ],
+  "fact": "Only researchers stay there temporarily.",
+  "id": "x28"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "hard",
+  "q": "How many players are on a rugby union team on the pitch?",
+  "a": "15",
+  "w": [
+   "11",
+   "13",
+   "7"
+  ],
+  "fact": "Rugby sevens uses seven players.",
+  "id": "x29"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Everyday",
+  "diff": "hard",
+  "q": "Which number is a dozen dozen called?",
+  "a": "Gross",
+  "w": [
+   "Score",
+   "Myriad",
+   "Century"
+  ],
+  "fact": "A gross is 144.",
+  "id": "x30"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "easy",
+  "q": "What is the currency of Kenya?",
+  "a": "Kenyan shilling",
+  "w": [
+   "Rand",
+   "Naira",
+   "Cedi"
+  ],
+  "fact": "It is divided into 100 cents.",
+  "id": "x31"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "easy",
+  "q": "What is the currency of the United Kingdom?",
+  "a": "Pound sterling",
+  "w": [
+   "Euro",
+   "Dollar",
+   "Franc"
+  ],
+  "fact": "It is the oldest currency still in use.",
+  "id": "x32"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "medium",
+  "q": "What is the currency of Nigeria?",
+  "a": "Naira",
+  "w": [
+   "Cedi",
+   "Rand",
+   "Shilling"
+  ],
+  "fact": "The symbol is ₦.",
+  "id": "x33"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "medium",
+  "q": "What is the currency of South Africa?",
+  "a": "Rand",
+  "w": [
+   "Pula",
+   "Kwacha",
+   "Birr"
+  ],
+  "fact": "It is named after the Witwatersrand.",
+  "id": "x34"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "medium",
+  "q": "What is the currency of Ghana?",
+  "a": "Cedi",
+  "w": [
+   "Naira",
+   "Dalasi",
+   "Leone"
+  ],
+  "fact": "Cedi means cowry shell.",
+  "id": "x35"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "medium",
+  "q": "Which language is spoken in Brazil?",
+  "a": "Portuguese",
+  "w": [
+   "Spanish",
+   "Brazilian",
+   "Italian"
+  ],
+  "fact": "It is the largest Portuguese-speaking country.",
+  "id": "x36"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "hard",
+  "q": "What is the currency of Ethiopia?",
+  "a": "Birr",
+  "w": [
+   "Shilling",
+   "Dinar",
+   "Pound"
+  ],
+  "fact": "It has been used for over a century.",
+  "id": "x37"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Language & Money",
+  "diff": "hard",
+  "q": "What is the currency of Tanzania?",
+  "a": "Tanzanian shilling",
+  "w": [
+   "Kwacha",
+   "Birr",
+   "Metical"
+  ],
+  "fact": "Swahili is the national language there.",
+  "id": "x38"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "easy",
+  "q": "Which planet do we live on?",
+  "a": "Earth",
+  "w": [
+   "Mars",
+   "Venus",
+   "Mercury"
+  ],
+  "fact": "Earth is the third planet from the Sun.",
+  "id": "x39"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "easy",
+  "q": "What is the closest star to Earth?",
+  "a": "The Sun",
+  "w": [
+   "Sirius",
+   "Polaris",
+   "Proxima Centauri"
+  ],
+  "fact": "It is about 150 million km away.",
+  "id": "x40"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "easy",
+  "q": "What force keeps us on the ground?",
+  "a": "Gravity",
+  "w": [
+   "Magnetism",
+   "Friction",
+   "Wind"
+  ],
+  "fact": "Gravity pulls objects towards each other.",
+  "id": "x41"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "medium",
+  "q": "How many planets are in our solar system?",
+  "a": "8",
+  "w": [
+   "9",
+   "7",
+   "10"
+  ],
+  "fact": "Pluto was reclassified as a dwarf planet in 2006.",
+  "id": "x42"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "medium",
+  "q": "What is the Earth's largest desert (including polar ones)?",
+  "a": "Antarctica",
+  "w": [
+   "Sahara",
+   "Gobi",
+   "Arabian"
+  ],
+  "fact": "It is a polar desert, with very little precipitation.",
+  "id": "x43"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "medium",
+  "q": "What gives the sky its blue colour?",
+  "a": "Scattering of sunlight",
+  "w": [
+   "Reflection from oceans",
+   "Ozone",
+   "Dust"
+  ],
+  "fact": "Short blue wavelengths scatter most.",
+  "id": "x44"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "medium",
+  "q": "What is the boiling point of water at sea level?",
+  "a": "100 °C",
+  "w": [
+   "90 °C",
+   "120 °C",
+   "80 °C"
+  ],
+  "fact": "Water boils at lower temperatures on high mountains.",
+  "id": "x45"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "hard",
+  "q": "What is the most abundant gas in Earth's atmosphere?",
+  "a": "Nitrogen",
+  "w": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Argon"
+  ],
+  "fact": "It makes up about 78 percent.",
+  "id": "x46"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "hard",
+  "q": "Which planet spins on its side?",
+  "a": "Uranus",
+  "w": [
+   "Neptune",
+   "Saturn",
+   "Mars"
+  ],
+  "fact": "Its axis is tilted about 98 degrees.",
+  "id": "x47"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Space & Earth",
+  "diff": "hard",
+  "q": "What type of rock is formed from cooled lava?",
+  "a": "Igneous",
+  "w": [
+   "Sedimentary",
+   "Metamorphic",
+   "Marble"
+  ],
+  "fact": "Basalt is a common example.",
+  "id": "x48"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Human Body",
+  "diff": "easy",
+  "q": "Which organ pumps blood around the body?",
+  "a": "Heart",
+  "w": [
+   "Lungs",
+   "Liver",
+   "Kidney"
+  ],
+  "fact": "It beats about 100,000 times a day.",
+  "id": "x49"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Human Body",
+  "diff": "easy",
+  "q": "How many senses do humans traditionally have?",
+  "a": "5",
+  "w": [
+   "4",
+   "6",
+   "7"
+  ],
+  "fact": "Sight, hearing, smell, taste and touch.",
+  "id": "x50"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Human Body",
+  "diff": "medium",
+  "q": "Which vitamin do we get from sunlight?",
+  "a": "Vitamin D",
+  "w": [
+   "Vitamin C",
+   "Vitamin A",
+   "Vitamin B12"
+  ],
+  "fact": "Skin makes it when exposed to UV light.",
+  "id": "x51"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Human Body",
+  "diff": "medium",
+  "q": "What carries oxygen in red blood cells?",
+  "a": "Haemoglobin",
+  "w": [
+   "Insulin",
+   "Collagen",
+   "Keratin"
+  ],
+  "fact": "It also gives blood its red colour.",
+  "id": "x52"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Human Body",
+  "diff": "hard",
+  "q": "Which part of the brain controls balance?",
+  "a": "Cerebellum",
+  "w": [
+   "Cortex",
+   "Hippocampus",
+   "Thalamus"
+  ],
+  "fact": "It sits at the back of the skull.",
+  "id": "x53"
+ },
+ {
+  "cat": "Science & Nature",
+  "sub": "Human Body",
+  "diff": "hard",
+  "q": "What is the smallest bone in the human body?",
+  "a": "Stapes",
+  "w": [
+   "Femur",
+   "Hyoid",
+   "Patella"
+  ],
+  "fact": "It is in the middle ear.",
+  "id": "x54"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "easy",
+  "q": "What is the tallest animal in the world?",
+  "a": "Giraffe",
+  "w": [
+   "Elephant",
+   "Camel",
+   "Ostrich"
+  ],
+  "fact": "A giraffe can reach about 5.5 metres.",
+  "id": "x55"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "easy",
+  "q": "What is the largest land animal?",
+  "a": "African elephant",
+  "w": [
+   "Rhino",
+   "Hippo",
+   "Giraffe"
+  ],
+  "fact": "Males weigh up to six tonnes.",
+  "id": "x56"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "easy",
+  "q": "Which animal is known for its black and white stripes?",
+  "a": "Zebra",
+  "w": [
+   "Tiger",
+   "Okapi",
+   "Badger"
+  ],
+  "fact": "No two zebras have the same stripes.",
+  "id": "x57"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "medium",
+  "q": "Which is the fastest land animal?",
+  "a": "Cheetah",
+  "w": [
+   "Lion",
+   "Leopard",
+   "Pronghorn"
+  ],
+  "fact": "It can reach about 100 km/h in short bursts.",
+  "id": "x58"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "medium",
+  "q": "What is a baby kangaroo called?",
+  "a": "Joey",
+  "w": [
+   "Cub",
+   "Kit",
+   "Pup"
+  ],
+  "fact": "It lives in its mother's pouch.",
+  "id": "x59"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "medium",
+  "q": "Which are the Big Five safari animals? Pick the correct set.",
+  "a": "Lion, leopard, rhino, elephant, buffalo",
+  "w": [
+   "Lion, tiger, bear, wolf, fox",
+   "Zebra, giraffe, hippo, cheetah, hyena",
+   "Gorilla, lion, rhino, croc, eagle"
+  ],
+  "fact": "The name comes from the hardest animals to hunt on foot.",
+  "id": "x60"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "medium",
+  "q": "Which bird cannot fly and is the largest in the world?",
+  "a": "Ostrich",
+  "w": [
+   "Emu",
+   "Penguin",
+   "Kiwi"
+  ],
+  "fact": "It can run at about 70 km/h.",
+  "id": "x61"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "hard",
+  "q": "How many hearts does an octopus have?",
+  "a": "3",
+  "w": [
+   "1",
+   "2",
+   "8"
+  ],
+  "fact": "Two pump blood to the gills and one to the body.",
+  "id": "x62"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "hard",
+  "q": "Which mammal lays eggs?",
+  "a": "Platypus",
+  "w": [
+   "Bat",
+   "Otter",
+   "Pangolin"
+  ],
+  "fact": "Echidnas lay eggs too.",
+  "id": "x63"
+ },
+ {
+  "cat": "Animals",
+  "sub": "Wildlife",
+  "diff": "hard",
+  "q": "What is a group of lions called?",
+  "a": "Pride",
+  "w": [
+   "Pack",
+   "Herd",
+   "Troop"
+  ],
+  "fact": "Prides are mostly related females and cubs.",
+  "id": "x64"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "easy",
+  "q": "What does \"WiFi\" let you do?",
+  "a": "Connect wirelessly to the internet",
+  "w": [
+   "Charge a phone",
+   "Print photos",
+   "Make toast"
+  ],
+  "fact": "It uses radio waves.",
+  "id": "x65"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "easy",
+  "q": "Which company makes the iPhone?",
+  "a": "Apple",
+  "w": [
+   "Samsung",
+   "Google",
+   "Nokia"
+  ],
+  "fact": "The first iPhone launched in 2007.",
+  "id": "x66"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "medium",
+  "q": "What does \"CPU\" stand for?",
+  "a": "Central Processing Unit",
+  "w": [
+   "Computer Power Unit",
+   "Central Program Unit",
+   "Core Peripheral Utility"
+  ],
+  "fact": "It is the brain of a computer.",
+  "id": "x67"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "medium",
+  "q": "Which Kenyan mobile money service launched in 2007?",
+  "a": "M-Pesa",
+  "w": [
+   "Airtel Money",
+   "T-Kash",
+   "Equitel"
+  ],
+  "fact": "It revolutionised payments across Africa.",
+  "id": "x68"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "medium",
+  "q": "What does \"HTTP\" stand for?",
+  "a": "HyperText Transfer Protocol",
+  "w": [
+   "High Transfer Text Process",
+   "Hyper Tool Transfer Page",
+   "Host Text Transport Protocol"
+  ],
+  "fact": "It is the web's basic protocol.",
+  "id": "x69"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "medium",
+  "q": "Who founded Microsoft with Paul Allen?",
+  "a": "Bill Gates",
+  "w": [
+   "Steve Jobs",
+   "Mark Zuckerberg",
+   "Elon Musk"
+  ],
+  "fact": "It was founded in 1975.",
+  "id": "x70"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "hard",
+  "q": "What does \"AI\" stand for?",
+  "a": "Artificial Intelligence",
+  "w": [
+   "Automated Internet",
+   "Advanced Input",
+   "Applied Interface"
+  ],
+  "fact": "Chatbots are one popular kind.",
+  "id": "x71"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "hard",
+  "q": "Which programming language is named after a snake?",
+  "a": "Python",
+  "w": [
+   "Java",
+   "Ruby",
+   "Swift"
+  ],
+  "fact": "It is named after Monty Python.",
+  "id": "x72"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "hard",
+  "q": "Who invented the World Wide Web?",
+  "a": "Tim Berners-Lee",
+  "w": [
+   "Bill Gates",
+   "Steve Wozniak",
+   "Vint Cerf"
+  ],
+  "fact": "He proposed it in 1989.",
+  "id": "x73"
+ },
+ {
+  "cat": "Technology",
+  "sub": "Computers & Internet",
+  "diff": "easy",
+  "q": "What is the most-used search engine in the world?",
+  "a": "Google",
+  "w": [
+   "Bing",
+   "Yahoo",
+   "DuckDuckGo"
+  ],
+  "fact": "Its name comes from the maths term googol.",
+  "id": "x74"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "easy",
+  "q": "Which civilisation built Machu Picchu?",
+  "a": "Inca",
+  "w": [
+   "Aztec",
+   "Maya",
+   "Olmec"
+  ],
+  "fact": "It is in the Andes of Peru.",
+  "id": "x75"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "medium",
+  "q": "Who was the first President of the United States?",
+  "a": "George Washington",
+  "w": [
+   "Abraham Lincoln",
+   "Thomas Jefferson",
+   "John Adams"
+  ],
+  "fact": "He served from 1789 to 1797.",
+  "id": "x76"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "medium",
+  "q": "In which year did the French Revolution begin?",
+  "a": "1789",
+  "w": [
+   "1799",
+   "1776",
+   "1815"
+  ],
+  "fact": "The Bastille was stormed on 14 July 1789.",
+  "id": "x77"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "medium",
+  "q": "Which queen ruled Britain for 70 years?",
+  "a": "Elizabeth II",
+  "w": [
+   "Victoria",
+   "Elizabeth I",
+   "Anne"
+  ],
+  "fact": "She reigned from 1952 to 2022.",
+  "id": "x78"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "medium",
+  "q": "Who was the leader of Nazi Germany?",
+  "a": "Adolf Hitler",
+  "w": [
+   "Otto von Bismarck",
+   "Kaiser Wilhelm II",
+   "Erwin Rommel"
+  ],
+  "fact": "World War II lasted from 1939 to 1945.",
+  "id": "x79"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Which ancient wonder stood at Alexandria?",
+  "a": "Lighthouse (Pharos)",
+  "w": [
+   "Colossus",
+   "Hanging Gardens",
+   "Temple of Artemis"
+  ],
+  "fact": "It guided ships for centuries.",
+  "id": "x80"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Who was the African queen who fought the Romans?",
+  "a": "Cleopatra",
+  "w": [
+   "Nefertiti",
+   "Nzinga",
+   "Yaa Asantewaa"
+  ],
+  "fact": "She ruled Egypt as the last Ptolemaic queen.",
+  "id": "x81"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Which wall separated East and West Berlin?",
+  "a": "Berlin Wall",
+  "w": [
+   "Great Wall",
+   "Wailing Wall",
+   "Hadrian's Wall"
+  ],
+  "fact": "It stood from 1961 to 1989.",
+  "id": "x82"
+ },
+ {
+  "cat": "History",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Who was the first woman to win a Nobel Prize?",
+  "a": "Marie Curie",
+  "w": [
+   "Rosalind Franklin",
+   "Mother Teresa",
+   "Ada Lovelace"
+  ],
+  "fact": "She won in Physics (1903) and Chemistry (1911).",
+  "id": "x83"
+ },
+ {
+  "cat": "History",
+  "sub": "African Leaders",
+  "diff": "easy",
+  "q": "Who was South Africa's anti-apartheid leader jailed for 27 years?",
+  "a": "Nelson Mandela",
+  "w": [
+   "Steve Biko",
+   "Desmond Tutu",
+   "Oliver Tambo"
+  ],
+  "fact": "He was freed in 1990.",
+  "id": "x84"
+ },
+ {
+  "cat": "History",
+  "sub": "African Leaders",
+  "diff": "medium",
+  "q": "Who was Egypt's president known for nationalising the Suez Canal?",
+  "a": "Gamal Abdel Nasser",
+  "w": [
+   "Anwar Sadat",
+   "Hosni Mubarak",
+   "Mohamed Morsi"
+  ],
+  "fact": "He did so in 1956.",
+  "id": "x85"
+ },
+ {
+  "cat": "History",
+  "sub": "African Leaders",
+  "diff": "medium",
+  "q": "Who led Ghana to independence?",
+  "a": "Kwame Nkrumah",
+  "w": [
+   "Jerry Rawlings",
+   "Kofi Annan",
+   "John Mahama"
+  ],
+  "fact": "Ghana was the first sub-Saharan colony to become independent.",
+  "id": "x86"
+ },
+ {
+  "cat": "History",
+  "sub": "African Leaders",
+  "diff": "hard",
+  "q": "Which Ugandan president ruled from 1971 to 1979?",
+  "a": "Idi Amin",
+  "w": [
+   "Milton Obote",
+   "Yoweri Museveni",
+   "Yusuf Lule"
+  ],
+  "fact": "He was ousted by Tanzanian forces.",
+  "id": "x87"
+ },
+ {
+  "cat": "History",
+  "sub": "African Leaders",
+  "diff": "hard",
+  "q": "Which Zambian leader was the country's first president?",
+  "a": "Kenneth Kaunda",
+  "w": [
+   "Frederick Chiluba",
+   "Levy Mwanawasa",
+   "Michael Sata"
+  ],
+  "fact": "He led from 1964 to 1991.",
+  "id": "x88"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "easy",
+  "q": "Which is the largest country in the world by area?",
+  "a": "Russia",
+  "w": [
+   "Canada",
+   "China",
+   "USA"
+  ],
+  "fact": "It spans eleven time zones.",
+  "id": "x89"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "easy",
+  "q": "Which continent is Kenya in?",
+  "a": "Africa",
+  "w": [
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "fact": "Kenya is on the east coast.",
+  "id": "x90"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "medium",
+  "q": "Which river flows through Cairo?",
+  "a": "Nile",
+  "w": [
+   "Niger",
+   "Congo",
+   "Zambezi"
+  ],
+  "fact": "Cairo sits at the start of the Nile Delta.",
+  "id": "x91"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "medium",
+  "q": "Which is the largest ocean?",
+  "a": "Pacific",
+  "w": [
+   "Atlantic",
+   "Indian",
+   "Arctic"
+  ],
+  "fact": "It holds more than half of Earth's free water.",
+  "id": "x92"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "medium",
+  "q": "Which country has the most people (2024 estimates)?",
+  "a": "India",
+  "w": [
+   "China",
+   "USA",
+   "Indonesia"
+  ],
+  "fact": "India passed China in 2023.",
+  "id": "x93"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "medium",
+  "q": "Which mountain range separates Europe from Asia?",
+  "a": "Ural Mountains",
+  "w": [
+   "Alps",
+   "Andes",
+   "Himalayas"
+  ],
+  "fact": "They run through Russia and Kazakhstan.",
+  "id": "x94"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Which is the world's driest desert (non-polar)?",
+  "a": "Atacama",
+  "w": [
+   "Sahara",
+   "Kalahari",
+   "Namib"
+  ],
+  "fact": "Some of its weather stations have never recorded rain.",
+  "id": "x95"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Which African country has the most pyramids?",
+  "a": "Sudan",
+  "w": [
+   "Egypt",
+   "Libya",
+   "Ethiopia"
+  ],
+  "fact": "Sudan has more than Egypt.",
+  "id": "x96"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Which African lake is the deepest?",
+  "a": "Lake Tanganyika",
+  "w": [
+   "Lake Victoria",
+   "Lake Malawi",
+   "Lake Turkana"
+  ],
+  "fact": "It is the second deepest lake in the world.",
+  "id": "x97"
+ },
+ {
+  "cat": "Geography",
+  "sub": "World",
+  "diff": "hard",
+  "q": "Which waterfall is known locally as \"The Smoke That Thunders\"?",
+  "a": "Victoria Falls",
+  "w": [
+   "Niagara Falls",
+   "Iguazu Falls",
+   "Angel Falls"
+  ],
+  "fact": "It is on the border of Zambia and Zimbabwe.",
+  "id": "x98"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "easy",
+  "q": "Which country is famous for pizza?",
+  "a": "Italy",
+  "w": [
+   "France",
+   "Spain",
+   "Greece"
+  ],
+  "fact": "Pizza Margherita was named after a queen.",
+  "id": "x99"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "easy",
+  "q": "Sushi comes from which country?",
+  "a": "Japan",
+  "w": [
+   "China",
+   "Thailand",
+   "Korea"
+  ],
+  "fact": "It is usually made with vinegared rice.",
+  "id": "x100"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "easy",
+  "q": "Which fruit is known for keeping the doctor away?",
+  "a": "Apple",
+  "w": [
+   "Banana",
+   "Orange",
+   "Grape"
+  ],
+  "fact": "An old saying, \"an apple a day\".",
+  "id": "x101"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "medium",
+  "q": "What is the main ingredient of guacamole?",
+  "a": "Avocado",
+  "w": [
+   "Tomato",
+   "Pea",
+   "Cucumber"
+  ],
+  "fact": "It is from Mexico.",
+  "id": "x102"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "medium",
+  "q": "Which spice is the most expensive by weight?",
+  "a": "Saffron",
+  "w": [
+   "Cinnamon",
+   "Vanilla",
+   "Cardamom"
+  ],
+  "fact": "It comes from crocus flowers.",
+  "id": "x103"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "medium",
+  "q": "Which West African dish features rice cooked in tomato sauce?",
+  "a": "Jollof rice",
+  "w": [
+   "Fufu",
+   "Egusi",
+   "Waakye"
+  ],
+  "fact": "The jollof wars between Nigeria and Ghana are famous.",
+  "id": "x104"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "medium",
+  "q": "Which drink is made from coffee beans originating in Ethiopia?",
+  "a": "Coffee",
+  "w": [
+   "Tea",
+   "Cocoa",
+   "Maté"
+  ],
+  "fact": "Ethiopia is the birthplace of coffee.",
+  "id": "x105"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "hard",
+  "q": "Which country is the biggest producer of tea in Africa?",
+  "a": "Kenya",
+  "w": [
+   "Tanzania",
+   "Uganda",
+   "Malawi"
+  ],
+  "fact": "Kenyan tea is exported worldwide.",
+  "id": "x106"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "hard",
+  "q": "Which nut is used to make marzipan?",
+  "a": "Almond",
+  "w": [
+   "Peanut",
+   "Cashew",
+   "Walnut"
+  ],
+  "fact": "It is also used in Christmas cakes.",
+  "id": "x107"
+ },
+ {
+  "cat": "Food & Drink",
+  "sub": "Around the World",
+  "diff": "hard",
+  "q": "Which cheese is traditionally on a Greek salad?",
+  "a": "Feta",
+  "w": [
+   "Cheddar",
+   "Gouda",
+   "Brie"
+  ],
+  "fact": "Feta is made from sheep or goat milk.",
+  "id": "x108"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "easy",
+  "q": "Who wrote \"Things Fall Apart\"?",
+  "a": "Chinua Achebe",
+  "w": [
+   "Wole Soyinka",
+   "Ngugi wa Thiong'o",
+   "Chimamanda Adichie"
+  ],
+  "fact": "It was published in 1958.",
+  "id": "x109"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "easy",
+  "q": "Who wrote the Harry Potter books?",
+  "a": "J.K. Rowling",
+  "w": [
+   "Roald Dahl",
+   "Stephen King",
+   "C.S. Lewis"
+  ],
+  "fact": "The series has sold over 500 million copies.",
+  "id": "x110"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "medium",
+  "q": "Which Kenyan author wrote \"Weep Not, Child\"?",
+  "a": "Ngugi wa Thiong'o",
+  "w": [
+   "Meja Mwangi",
+   "Binyavanga Wainaina",
+   "Marjorie Oludhe"
+  ],
+  "fact": "It was the first major English novel by an East African.",
+  "id": "x111"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "medium",
+  "q": "Who wrote \"Romeo and Juliet\"?",
+  "a": "William Shakespeare",
+  "w": [
+   "Charles Dickens",
+   "Jane Austen",
+   "Mark Twain"
+  ],
+  "fact": "It was written in the 1590s.",
+  "id": "x112"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "medium",
+  "q": "Which Nigerian writer won the Nobel Prize in Literature in 1986?",
+  "a": "Wole Soyinka",
+  "w": [
+   "Chinua Achebe",
+   "Ben Okri",
+   "Buchi Emecheta"
+  ],
+  "fact": "He was the first African Nobel laureate in literature.",
+  "id": "x113"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "hard",
+  "q": "Which Kenyan wrote the memoir \"One Day I Will Write About This Place\"?",
+  "a": "Binyavanga Wainaina",
+  "w": [
+   "Yvonne Owuor",
+   "Ngugi wa Thiong'o",
+   "Wangari Maathai"
+  ],
+  "fact": "He founded Kwani? magazine.",
+  "id": "x114"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "hard",
+  "q": "Who painted the Mona Lisa?",
+  "a": "Leonardo da Vinci",
+  "w": [
+   "Michelangelo",
+   "Raphael",
+   "Van Gogh"
+  ],
+  "fact": "It hangs in the Louvre in Paris.",
+  "id": "x115"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Literature",
+  "diff": "hard",
+  "q": "Who wrote \"Americanah\"?",
+  "a": "Chimamanda Ngozi Adichie",
+  "w": [
+   "Buchi Emecheta",
+   "Tsitsi Dangarembga",
+   "Nawal El Saadawi"
+  ],
+  "fact": "It was published in 2013.",
+  "id": "x116"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Art & Culture",
+  "diff": "easy",
+  "q": "Which colours are primary colours (paint)?",
+  "a": "Red, yellow, blue",
+  "w": [
+   "Red, green, blue",
+   "Black, white, grey",
+   "Orange, green, purple"
+  ],
+  "fact": "All other colours can be mixed from them.",
+  "id": "x117"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Art & Culture",
+  "diff": "medium",
+  "q": "Which artist painted \"Starry Night\"?",
+  "a": "Vincent van Gogh",
+  "w": [
+   "Claude Monet",
+   "Pablo Picasso",
+   "Salvador Dali"
+  ],
+  "fact": "He painted it in 1889.",
+  "id": "x118"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Art & Culture",
+  "diff": "medium",
+  "q": "The Maasai are known for beaded jewellery from which region?",
+  "a": "East Africa",
+  "w": [
+   "West Africa",
+   "North Africa",
+   "Southern Africa"
+  ],
+  "fact": "Different colours carry different meanings.",
+  "id": "x119"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Art & Culture",
+  "diff": "hard",
+  "q": "Which instrument is the Kenyan \"nyatiti\"?",
+  "a": "A lyre",
+  "w": [
+   "A drum",
+   "A flute",
+   "A trumpet"
+  ],
+  "fact": "It is a traditional Luo eight-string lyre.",
+  "id": "x120"
+ },
+ {
+  "cat": "Books & Art",
+  "sub": "Art & Culture",
+  "diff": "hard",
+  "q": "Which African art form uses wax-print fabric called?",
+  "a": "Ankara",
+  "w": [
+   "Kikoy",
+   "Kanga",
+   "Dashiki"
+  ],
+  "fact": "Ankara prints are popular across West Africa.",
+  "id": "x121"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of Asia",
+  "diff": "medium",
+  "q": "What is the capital of Philippines?",
+  "a": "Manila",
+  "w": [
+   "Hanoi",
+   "Seoul",
+   "Tehran"
+  ],
+  "fact": "Manila is the answer for Philippines.",
+  "id": "x122"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of Asia",
+  "diff": "easy",
+  "q": "What is the capital of Malaysia?",
+  "a": "Kuala Lumpur",
+  "w": [
+   "Bangkok",
+   "Tokyo",
+   "Seoul"
+  ],
+  "fact": "Kuala Lumpur is the answer for Malaysia.",
+  "id": "x123"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of Asia",
+  "diff": "medium",
+  "q": "What is the capital of Nepal?",
+  "a": "Kathmandu",
+  "w": [
+   "New Delhi",
+   "Islamabad",
+   "Baghdad"
+  ],
+  "fact": "Kathmandu is the answer for Nepal.",
+  "id": "x124"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of Asia",
+  "diff": "medium",
+  "q": "What is the capital of Bangladesh?",
+  "a": "Dhaka",
+  "w": [
+   "Islamabad",
+   "Tehran",
+   "Jakarta"
+  ],
+  "fact": "Dhaka is the answer for Bangladesh.",
+  "id": "x125"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of Asia",
+  "diff": "easy",
+  "q": "What is the capital of Iraq?",
+  "a": "Baghdad",
+  "w": [
+   "Hanoi",
+   "Jakarta",
+   "New Delhi"
+  ],
+  "fact": "Baghdad is the answer for Iraq.",
+  "id": "x126"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of India?",
+  "a": "Rupee",
+  "w": [
+   "Yen",
+   "Zloty",
+   "Lira"
+  ],
+  "fact": "Rupee is the answer for India.",
+  "id": "x127"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Switzerland?",
+  "a": "Franc",
+  "w": [
+   "Lira",
+   "Peso",
+   "Pula"
+  ],
+  "fact": "Franc is the answer for Switzerland.",
+  "id": "x128"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "easy",
+  "q": "What is the currency of Russia?",
+  "a": "Ruble",
+  "w": [
+   "Yuan",
+   "Dirham",
+   "Dinar"
+  ],
+  "fact": "Ruble is the answer for Russia.",
+  "id": "x129"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of China?",
+  "a": "Yuan",
+  "w": [
+   "Dinar",
+   "Dirham",
+   "Pula"
+  ],
+  "fact": "Yuan is the answer for China.",
+  "id": "x130"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Mexico?",
+  "a": "Peso",
+  "w": [
+   "Rupee",
+   "Pula",
+   "Franc"
+  ],
+  "fact": "Peso is the answer for Mexico.",
+  "id": "x131"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "easy",
+  "q": "What is the currency of Turkey?",
+  "a": "Lira",
+  "w": [
+   "Egyptian pound",
+   "Real",
+   "Peso"
+  ],
+  "fact": "Lira is the answer for Turkey.",
+  "id": "x132"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Egypt?",
+  "a": "Egyptian pound",
+  "w": [
+   "Kwacha",
+   "Lira",
+   "Rupee"
+  ],
+  "fact": "Egyptian pound is the answer for Egypt.",
+  "id": "x133"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Uganda?",
+  "a": "Ugandan shilling",
+  "w": [
+   "Yen",
+   "Dinar",
+   "Lira"
+  ],
+  "fact": "Ugandan shilling is the answer for Uganda.",
+  "id": "x134"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "easy",
+  "q": "What is the currency of Zambia?",
+  "a": "Kwacha",
+  "w": [
+   "Peso",
+   "Zloty",
+   "Lira"
+  ],
+  "fact": "Kwacha is the answer for Zambia.",
+  "id": "x135"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Botswana?",
+  "a": "Pula",
+  "w": [
+   "Ugandan shilling",
+   "Kwacha",
+   "Yen"
+  ],
+  "fact": "Pula is the answer for Botswana.",
+  "id": "x136"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Morocco?",
+  "a": "Dirham",
+  "w": [
+   "Yen",
+   "Zloty",
+   "Ruble"
+  ],
+  "fact": "Dirham is the answer for Morocco.",
+  "id": "x137"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "easy",
+  "q": "What is the currency of Algeria?",
+  "a": "Dinar",
+  "w": [
+   "Rupee",
+   "Real",
+   "Dirham"
+  ],
+  "fact": "Dinar is the answer for Algeria.",
+  "id": "x138"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Brazil?",
+  "a": "Real",
+  "w": [
+   "Dinar",
+   "Lira",
+   "Zloty"
+  ],
+  "fact": "Real is the answer for Brazil.",
+  "id": "x139"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "medium",
+  "q": "What is the currency of Poland?",
+  "a": "Zloty",
+  "w": [
+   "Pula",
+   "Ruble",
+   "Yen"
+  ],
+  "fact": "Zloty is the answer for Poland.",
+  "id": "x140"
+ },
+ {
+  "cat": "General Knowledge",
+  "sub": "Currencies",
+  "diff": "easy",
+  "q": "What is the currency of South Korea?",
+  "a": "Won",
+  "w": [
+   "Yen",
+   "Ruble",
+   "Peso"
+  ],
+  "fact": "Won is the answer for South Korea.",
+  "id": "x141"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of the Americas & Europe",
+  "diff": "medium",
+  "q": "What is the capital of Jamaica?",
+  "a": "Kingston",
+  "w": [
+   "Buenos Aires",
+   "Brasília",
+   "Dublin"
+  ],
+  "fact": "Kingston is the answer for Jamaica.",
+  "id": "x142"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of the Americas & Europe",
+  "diff": "medium",
+  "q": "What is the capital of Hungary?",
+  "a": "Budapest",
+  "w": [
+   "Oslo",
+   "Bogotá",
+   "Ottawa"
+  ],
+  "fact": "Budapest is the answer for Hungary.",
+  "id": "x143"
+ },
+ {
+  "cat": "Geography",
+  "sub": "Capitals of the Americas & Europe",
+  "diff": "medium",
+  "q": "What is the capital of Czechia?",
+  "a": "Prague",
+  "w": [
+   "Ottawa",
+   "Brasília",
+   "Buenos Aires"
+  ],
+  "fact": "Prague is the answer for Czechia.",
+  "id": "x144"
  }
 ]

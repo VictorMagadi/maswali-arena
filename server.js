@@ -1,4 +1,5 @@
 const express = require('express');
+const gen = require('./gen');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -14,6 +15,23 @@ if (!fs.existsSync(QFILE)) fs.copyFileSync(path.join(__dirname, 'data', 'questio
 
 // ---------- question bank ----------
 let QS = JSON.parse(fs.readFileSync(QFILE, 'utf8'));
+// Merge new questions shipped with the repo into a persistent data volume (once per id; admin deletions stay deleted).
+(function mergeSeed() {
+  const SEED = path.join(__dirname, 'data', 'questions.json');
+  if (path.resolve(SEED) === path.resolve(QFILE)) return;
+  const SF = path.join(DATA, 'seeded.json');
+  let seeded; const first = !fs.existsSync(SF);
+  try { seeded = new Set(JSON.parse(fs.readFileSync(SF, 'utf8'))); } catch { seeded = new Set(); }
+  const have = new Set(QS.map(q => q.id)), texts = new Set(QS.map(q => q.q.toLowerCase())); let n = 0;
+  for (const q of JSON.parse(fs.readFileSync(SEED, 'utf8'))) {
+    if (seeded.has(q.id)) continue; seeded.add(q.id);
+    if (first && q.id[0] !== 'x') continue;            // original starter set was already in the volume
+    if (have.has(q.id) || texts.has(q.q.toLowerCase())) continue;
+    QS.push(q); n++;
+  }
+  fs.writeFileSync(SF, JSON.stringify([...seeded]));
+  if (n) { fs.writeFileSync(QFILE, JSON.stringify(QS, null, 1)); console.log('Merged ' + n + ' new seed questions'); }
+})();
 const saveQs = () => { fs.writeFileSync(QFILE + '.tmp', JSON.stringify(QS, null, 1)); fs.renameSync(QFILE + '.tmp', QFILE); };
 const norm = s => String(s).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 const words = s => new Set(norm(s).split(' ').filter(w => w.length > 2));
@@ -85,6 +103,38 @@ app.post('/api/admin/import', adm, (req, res) => {   // bulk add (also usable fo
   if (added.length) saveQs(); res.json({ added: added.length, rejected });
 });
 
+// ---------- AI question generation (keeps the bank evolving) ----------
+let genBusy = false, lastGen = {};
+async function topUp({ cat, sub, diff = 'any', n = 10 }) {
+  const existing = shuffle(QS.filter(q => q.cat === cat && (!sub || q.sub === sub))).slice(0, 60).map(q => q.q);
+  const list = await gen.generate({ cat, sub, diff, n, existing });
+  const added = [], rejected = [];
+  for (const b of list) {
+    b.cat = cat; if (sub) b.sub = sub;
+    const q = validQ(b); if (typeof q === 'string') { rejected.push(q); continue; }
+    if (findDup(q)) { rejected.push('duplicate'); continue; }
+    q.id = newId(); q.src = 'ai'; QS.push(q); added.push(q.id);
+  }
+  if (added.length) saveQs();
+  console.log(`AI top-up ${cat}${sub ? '/' + sub : ''}: +${added.length}, rejected ${rejected.length}`);
+  return { added: added.length, rejected: rejected.length };
+}
+async function autoTopUp(cats, perCat = 8) {   // fire-and-forget; one run at a time, 10 min cooldown per category
+  if (!gen.enabled() || genBusy) return; genBusy = true;
+  try { for (const cat of cats) { if (Date.now() - (lastGen[cat] || 0) < 600e3) continue; lastGen[cat] = Date.now(); await topUp({ cat, n: perCat }).catch(e => console.error('top-up failed', e.message)); } }
+  finally { genBusy = false; }
+}
+function scheduledTopUp() {   // every AUTO_HOURS: grow the least-stocked categories
+  const count = {}; QS.forEach(q => count[q.cat] = (count[q.cat] || 0) + 1);
+  autoTopUp(Object.keys(count).sort((a, b) => count[a] - count[b]).slice(0, 3), 10);
+}
+if (gen.enabled()) { setTimeout(scheduledTopUp, 30e3); setInterval(scheduledTopUp, (+process.env.AUTO_HOURS || 6) * 3600e3); }
+app.get('/api/ai', (req, res) => res.json({ enabled: gen.enabled() }));
+app.post('/api/admin/generate', adm, async (req, res) => {
+  try { const { cat, sub, diff, n } = req.body; if (!cat) return res.status(400).json({ error: 'cat required' }); res.json(await topUp({ cat, sub, diff, n: Math.min(20, +n || 10) })); }
+  catch (e) { res.status(500).json({ error: e.message }); }
+});
+
 // ---------- game ----------
 const rooms = new Map();
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -139,6 +189,7 @@ function startMain(r) {
   const time = s.mode === 'quick' ? 5 : s.time;
   const qs = pickQuestions(r, catsOf(r), s.diff, s.count);
   if (!qs.length) return 'No questions match those settings';
+  autoTopUp(catsOf(r).filter(c => QS.filter(q => q.cat === c).length - r.used.size < 40).slice(0, 2));
   r.main = newRun(r, 'main', qs, time, null, 'Main game');
   for (const p of r.players.values()) { p.eliminated = false; p.team = null; r.main.scores[p.key] = 0; r.main.streaks[p.key] = 0; }
   if (s.mode === 'team') shuffle(active(r)).forEach((p, i) => p.team = TEAMS[i % 2]);
