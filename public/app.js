@@ -7,6 +7,9 @@ const L = {
 const deviceId = L.get('dev') || (() => { const d = Math.random().toString(36).slice(2) + Date.now().toString(36); L.set('dev', d); return d; })();
 let V = null, META = {}, endsAt = 0, M = null, muted = !!L.get('mute'), lastKey = '', sess = L.get('sess'), cdlg = { type: 'group', cat: 'Mixed', count: 5, to: '' };
 const MODES = { classic: ['Classic', 'Everyone answers at once'], quick: ['Quick Fire', '5-second questions'], elimination: ['Elimination', 'Lowest scorer out every 3 questions'], team: ['Teams', 'Simba vs Chui, scores combined'] };
+const CI = { 'Kenyan': ['🇰🇪', '#bb0a1e'], 'African': ['🌍', '#e07b00'], 'Worldwide': ['🌐', '#1e88e5'], 'Movies & TV': ['🎬', '#8e24aa'], 'Music': ['🎵', '#d81b60'], 'Comedy': ['😂', '#f9a825'], 'Pop Culture': ['🔥', '#ff5722'], 'Sports': ['⚽', '#2e9e4f'], 'General Knowledge': ['🧠', '#00acc1'], 'Science & Nature': ['🔬', '#43a047'], 'Animals': ['🦒', '#a1887f'], 'Technology': ['💻', '#5c6bc0'], 'History': ['🏛️', '#8d6e63'], 'Geography': ['🗺️', '#00897b'], 'Food & Drink': ['🍲', '#e64a19'], 'Books & Art': ['🎨', '#7e57c2'], 'Mixed': ['🎲', '#f2c200'] };
+const ci = c => CI[c] || ['❓', '#888'];
+function confetti() { const cols = ['#d7261e', '#0a8a3a', '#f2c200', '#fff', '#1e88e5']; for (let i = 0; i < 70; i++) { const d = document.createElement('i'); d.className = 'cf'; d.style.cssText = `left:${Math.random() * 100}%;background:${cols[i % 5]};animation-delay:${Math.random() * 1.2}s;animation-duration:${2.4 + Math.random() * 2}s;transform:rotate(${Math.random() * 360}deg)`; $('#react').appendChild(d); setTimeout(() => d.remove(), 5500); } }
 const SHAPES = ['▲', '◆', '●', '■'], EMOJI = ['😂', '🔥', '👏', '😮', '😭', '💯', '🇰🇪', '🎉'];
 document.documentElement.dataset.theme = L.get('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
 
@@ -42,7 +45,7 @@ function onView() {
   if (k === lastKey) return; lastKey = k;
   if (V.phase === 'question') sfx.start();
   else if (V.phase === 'reveal' && V.me?.plays) (V.reveal.pts > 0 ? sfx.good : sfx.bad)();
-  else if (V.phase === 'final') sfx.win();
+  else if (V.phase === 'final') { sfx.win(); confetti(); }
 }
 setInterval(() => {
   if (!V || V.phase !== 'question') return;
@@ -58,7 +61,7 @@ const tagTeam = t => t ? `<span class="tag ${t.toLowerCase()}">${t}</span>` : ''
 
 function home() {
   const j = new URLSearchParams(location.search).get('join') || '';
-  return `<div class="hero"><h1>🦁 Maswali Arena</h1><p>Live trivia with your friends. No signup, just play.</p></div>
+  return `<div class="hero"><span class="lion">🦁</span><h1>Maswali Arena</h1><p>Live trivia with your friends. No signup, just play.</p></div>
   <div class="card"><h3>Join a game</h3><input class="code" id="jc" maxlength="5" placeholder="CODE" value="${esc(j)}" autocapitalize="characters" autocomplete="off">
   <input id="jn" maxlength="16" placeholder="Your nickname" value="${esc(L.get('name') || '')}"><button class="btn" data-act="join">Join</button></div>
   <div class="card"><h3>Host a game</h3><p class="mut">Get a room code and share the link. Players join from any phone, tablet or laptop.</p><button class="btn red" data-act="create">Create room</button></div>
@@ -74,7 +77,7 @@ function lobby() {
   h += `</div><div class="card"><h3>Players (${V.players.length})</h3>${playersBox()}</div>`;
   if (isHost()) {
     const cats = Object.keys(META), sel = s.cats;
-    h += `<div class="card"><label>Categories</label><div class="chips"><button class="chip ${sel.includes('Mixed') ? 'on' : ''}" data-act="cat" data-c="Mixed">🎲 Mixed</button>${cats.map(c => `<button class="chip ${sel.includes(c) ? 'on' : ''}" data-act="cat" data-c="${esc(c)}">${esc(c)} <small>${META[c].total}</small></button>`).join('')}</div>
+    h += `<div class="card"><label>Categories</label><div class="chips"></div><div class="cgrid">${['Mixed', ...cats].map(c => `<button class="cc ${sel.includes(c) ? 'on' : ''}" style="--cc:${ci(c)[1]}" data-act="cat" data-c="${esc(c)}"><span class="ico">${ci(c)[0]}</span><b>${c === 'Mixed' ? 'Mixed (all)' : esc(c)}</b><small>${c === 'Mixed' ? cats.reduce((a, k) => a + META[k].total, 0) : META[c].total} Qs</small></button>`).join('')}</div>
     <label>Mode</label><div class="chips">${Object.entries(MODES).map(([k, [n]]) => `<button class="chip ${s.mode === k ? 'on' : ''}" data-act="mode" data-m="${k}">${n}</button>`).join('')}</div><p class="mut" style="margin:0">${MODES[s.mode][1]}</p>
     <div class="row"><div><label>Difficulty</label><select data-set="diff">${['any', 'easy', 'medium', 'hard'].map(d => `<option value="${d}" ${s.diff === d ? 'selected' : ''}>${d[0].toUpperCase() + d.slice(1)}${d === 'any' ? ' (mixed)' : ''}</option>`).join('')}</select></div>
     <div><label>Questions</label><select data-set="count">${[5, 10, 15, 20, 30].map(n => `<option ${s.count === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
@@ -92,7 +95,7 @@ function hostBar() {
 function head() {
   const r = V.run, q = V.q;
   let sub = r.kind === 'main' ? MODES[V.settings.mode][0] : r.kind === 'h2h' ? '⚔️ Head-to-head' : '⚔️ Challenge';
-  return `<div class="qhead"><span>${r.kind !== 'main' ? esc(r.title) + ' · ' : ''}Q ${r.n}/${r.total}</span><span>${esc(q.cat)} · ${q.diff}</span><span>${sub}</span></div>`;
+  return `<div class="qhead"><span>${r.kind !== 'main' ? esc(r.title) + ' · ' : ''}Q ${r.n}/${r.total}</span><span class="cb" style="--cc:${ci(q.cat)[1]}">${ci(q.cat)[0]} ${esc(q.cat)} · ${q.diff}</span><span>${sub}</span></div>`;
 }
 function status() {
   if (isHost()) return `<p class="c mut">${V.phase === 'question' ? V.answered + ' / ' + V.expect + ' answered' : ''}</p>`;
@@ -104,7 +107,7 @@ function question() {
   const q = V.q, can = V.me?.plays && V.choice == null && !V.paused, rev = V.phase === 'reveal', R = V.reveal;
   let h = (V.paused ? '<div class="banner">⏸ Game paused by host</div>' : '') + head();
   h += rev ? '' : `<div class="timer"><i id="tbar"></i></div><div class="tnum" id="tnum">${Math.ceil(Math.max(0, V.left - 400) / 1000)}</div>`;
-  h += `<div class="q">${esc(q.text)}</div><div class="ans">${q.opts.map((o, i) => {
+  h += `<div class="q" style="--cc:${ci(q.cat)[1]}"><span>${esc(q.text)}</span></div><div class="ans">${q.opts.map((o, i) => {
     let c = 'a a' + i;
     if (rev) c += i === R.correct ? ' right' : i === V.choice ? ' wrong mine' : ' dim'; else if (V.choice === i) c += ' mine'; else if (V.choice != null) c += ' dim';
     return `<button class="${c}" ${can ? `data-act="answer" data-i="${i}"` : 'disabled'}><b>${SHAPES[i]}</b><span>${esc(o)}</span>${rev ? `<span class="cnt">${R.counts[i]}</span>` : ''}</button>`;
@@ -166,7 +169,7 @@ function renderModal() {
     const others = V.players.filter(x => x.name !== V.me.name && x.connected);
     m.innerHTML = `<div class="dlg"><h2>⚔️ Challenge</h2><div class="chips"><button class="chip on" data-act="ctype" data-t="group">The whole group</button><button class="chip" data-act="ctype" data-t="h2h">Head-to-head</button></div>
     <div id="h2hSel" hidden><label>Opponent</label><select id="cto">${others.map(o => `<option>${esc(o.name)}</option>`).join('')}</select></div>
-    <label>Category</label><select id="ccat"><option>Mixed</option>${Object.keys(META).map(c => `<option>${esc(c)}</option>`).join('')}</select>
+    <label>Category</label><select id="ccat"><option>Mixed</option>${Object.keys(META).map(c => `<option value="${esc(c)}">${ci(c)[0]} ${esc(c)}</option>`).join('')}</select>
     <label>Questions</label><div class="chips" id="ccount">${[5, 10, 15].map(n => `<button class="chip ${n === 5 ? 'on' : ''}" data-act="ccount" data-n="${n}">${n}</button>`).join('')}</div>
     <div class="ctl"><button class="btn" data-act="csend">Send</button><button class="btn dark" data-act="cclose">Cancel</button></div></div>`; return;
   }
