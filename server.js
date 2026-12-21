@@ -383,7 +383,7 @@ io.on('connection', sock => {
 
   // ---- host ----
   on('settings', (d, cb) => {
-    if (!isHost() || room.phase !== 'lobby') return cb({ ok: false });
+    if (!isHost() || !['lobby', 'final'].includes(room.phase)) return cb({ ok: false });
     const s = room.settings;
     if (Array.isArray(d.cats)) s.cats = d.cats.slice(0, 10).map(String);
     if (['any', 'easy', 'medium', 'hard'].includes(d.diff)) s.diff = d.diff;
@@ -419,11 +419,15 @@ io.on('connection', sock => {
     if (p.sid) { io.to(p.sid).emit('kicked'); io.sockets.sockets.get(p.sid)?.leave(room.code); }
     broadcast(room); earlyEnd(room);
   });
-  on('again', () => {
-    if (!isHost() || !['final', 'lobby'].includes(room.phase)) return;
+  on('again', (d, cb) => {
+    if (!isHost() || !['final', 'lobby'].includes(room.phase)) return cb({ ok: false });
     clearTimer(room); room.main = null; room.run = null; room.cur = null; room.phase = 'lobby'; room.paused = false;
     for (const p of room.players.values()) { p.eliminated = false; p.team = null; }
-    broadcast(room);
+    if (d.start) {
+      const err = room.settings.mode === 'team' && room.players.size < 2 ? 'Team mode needs 2+ players' : startMain(room);
+      if (err) { broadcast(room); return cb({ ok: false, error: err }); }
+    } else broadcast(room);
+    cb({ ok: true });
   });
   on('closeRoom', () => { if (!isHost()) return; clearTimer(room); io.to(room.code).emit('closed'); rooms.delete(room.code); room = null; });
   on('leave', () => { if (room && me) { me.connected = false; broadcast(room); room.players.delete(me.key); broadcast(room); room = null; } });

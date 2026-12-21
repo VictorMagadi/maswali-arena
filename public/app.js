@@ -71,18 +71,21 @@ function home() {
 function playersBox() {
   return `<div class="players">${V.players.map(p => `<span class="pl ${p.connected ? '' : 'off'}">${esc(p.name)} ${tagTeam(p.team)}${isHost() ? `<button data-act="kick" data-n="${esc(p.name)}" title="Kick">✕</button>` : ''}</span>`).join('') || '<span class="mut">Waiting for players…</span>'}</div>`;
 }
+function settingsPanel(s) {
+  const cats = Object.keys(META), sel = s.cats;
+  return `<div class="card"><label>Categories</label><div class="chips"></div><div class="cgrid">${['Mixed', ...cats].map(c => `<button class="cc ${sel.includes(c) ? 'on' : ''}" style="--cc:${ci(c)[1]}" data-act="cat" data-c="${esc(c)}"><span class="ico">${ci(c)[0]}</span><b>${c === 'Mixed' ? 'Mixed (all)' : esc(c)}</b><small>${c === 'Mixed' ? cats.reduce((a, k) => a + META[k].total, 0) : META[c].total} Qs</small></button>`).join('')}</div>
+    <label>Mode</label><div class="chips">${Object.entries(MODES).map(([k, [n]]) => `<button class="chip ${s.mode === k ? 'on' : ''}" data-act="mode" data-m="${k}">${n}</button>`).join('')}</div><p class="mut" style="margin:0">${MODES[s.mode][1]}</p>
+    <div class="row"><div><label>Difficulty</label><select data-set="diff">${['any', 'easy', 'medium', 'hard'].map(d => `<option value="${d}" ${s.diff === d ? 'selected' : ''}>${d[0].toUpperCase() + d.slice(1)}${d === 'any' ? ' (mixed)' : ''}</option>`).join('')}</select></div>
+    <div><label>Questions</label><select data-set="count">${[5, 10, 15, 20, 30].map(n => `<option ${s.count === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+    <div><label>Seconds</label><select data-set="time" ${s.mode === 'quick' ? 'disabled' : ''}>${[10, 15, 20, 30, 45].map(n => `<option ${s.time === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div></div></div>`;
+}
 function lobby() {
   const link = location.origin + '/?join=' + V.code, s = V.settings;
   let h = `<div class="card c"><label>Room code</label><div class="big">${[...V.code].map(c => `<b>${c}</b>`).join('')}</div><p class="mut" style="word-break:break-all">${esc(link)}</p>`;
   if (isHost()) h += `<div class="row"><button class="btn dark sm" data-act="copy">📋 Copy link</button><button class="btn dark sm" data-act="shareLink">📤 Share</button></div>`;
   h += `</div><div class="card"><h3>Players (${V.players.length})</h3>${playersBox()}</div>`;
   if (isHost()) {
-    const cats = Object.keys(META), sel = s.cats;
-    h += `<div class="card"><label>Categories</label><div class="chips"></div><div class="cgrid">${['Mixed', ...cats].map(c => `<button class="cc ${sel.includes(c) ? 'on' : ''}" style="--cc:${ci(c)[1]}" data-act="cat" data-c="${esc(c)}"><span class="ico">${ci(c)[0]}</span><b>${c === 'Mixed' ? 'Mixed (all)' : esc(c)}</b><small>${c === 'Mixed' ? cats.reduce((a, k) => a + META[k].total, 0) : META[c].total} Qs</small></button>`).join('')}</div>
-    <label>Mode</label><div class="chips">${Object.entries(MODES).map(([k, [n]]) => `<button class="chip ${s.mode === k ? 'on' : ''}" data-act="mode" data-m="${k}">${n}</button>`).join('')}</div><p class="mut" style="margin:0">${MODES[s.mode][1]}</p>
-    <div class="row"><div><label>Difficulty</label><select data-set="diff">${['any', 'easy', 'medium', 'hard'].map(d => `<option value="${d}" ${s.diff === d ? 'selected' : ''}>${d[0].toUpperCase() + d.slice(1)}${d === 'any' ? ' (mixed)' : ''}</option>`).join('')}</select></div>
-    <div><label>Questions</label><select data-set="count">${[5, 10, 15, 20, 30].map(n => `<option ${s.count === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
-    <div><label>Seconds</label><select data-set="time" ${s.mode === 'quick' ? 'disabled' : ''}>${[10, 15, 20, 30, 45].map(n => `<option ${s.time === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div></div></div>
+    h += settingsPanel(s) + `
     <button class="btn red" data-act="start">▶ Start game</button><p class="c"><button class="btn dark sm" data-act="closeRoom">🏠 Close room</button></p>`;
   } else {
     h += `<div class="banner">Waiting for the host to start…<br><small class="mut">${s.cats.join(', ')} · ${MODES[s.mode][0]} · ${s.count} questions</small></div><button class="btn dark" data-act="challengeOpen">⚔️ Challenge the group</button><p class="c"><button class="btn dark sm" data-act="leave">Leave room</button></p>`;
@@ -140,7 +143,9 @@ function final(ch) {
   let h = `<h2 class="c">${ch ? '⚔️ ' + esc(V.run.title) + ' — result' : '🎉 Final results'}</h2>${ch ? '' : teamsBox()}<div class="podium">${idx.map(i => { const p = b[i]; return `<div class="pd p${p.rank}">${p.rank === 1 ? '<div class="crown">👑</div>' : ''}<div class="n">${esc(p.name)}</div><div class="bar">${p.rank}</div><div class="sc">${p.score}</div></div>`; }).join('')}</div>`;
   h += rows(b, false);
   if (!ch) {
-    h += `<div class="ctl">${isHost() ? '<button class="btn" data-act="again">🔄 Play again</button>' : '<button class="btn" data-act="againWait">🔄 Play again</button>'}<button class="btn dark" data-act="share">📤 Share results</button></div>`;
+    if (isHost()) h += `<div class="card"><h3>🎮 Next game</h3><p class="mut" style="margin:0 0 10px">Same players, fresh questions, scores reset. Change settings below or start right away.</p><button class="btn red" data-act="again" data-start="1">▶ Start next game now</button>${settingsPanel(V.settings).replace('<div class="card">', '<div>')}</div>
+      <div class="ctl"><button class="btn dark" data-act="again">⚙️ Back to lobby</button><button class="btn dark" data-act="share">📤 Share results</button></div>`;
+    else h += `<div class="banner">⏳ Host is setting up the next game…<br><small class="mut">${V.settings.cats.join(', ')} · ${MODES[V.settings.mode][0]} · ${V.settings.count} questions</small></div><div class="ctl"><button class="btn dark" data-act="share">📤 Share results</button></div>`;
     if (!isHost()) h += `<button class="btn dark" data-act="challengeOpen">⚔️ Challenge the group</button>`;
     h += `<button class="btn dark" data-act="${isHost() ? 'closeRoom' : 'leave'}">🏠 Back to home</button>`;
   }
@@ -195,7 +200,7 @@ const acts = {
   leave() { emit('leave'); sess = null; L.set('sess', null); V = null; render(); },
   start() { emit('start', {}, r => !r.ok && toast(r.error || 'Cannot start')); },
   answer(e) { const i = +e.dataset.i; V.choice = i; render(); emit('answer', { i }); },
-  pause() { emit('pause'); }, skip() { emit('skip'); }, again() { emit('again'); },
+  pause() { emit('pause'); }, skip() { emit('skip'); }, again(e) { emit('again', { start: !!e.dataset.start }, r => r && r.error && toast(r.error)); },
   againWait() { toast('Waiting for the host to start another game'); },
   kick(e) { if (confirm('Remove ' + e.dataset.n + '?')) emit('kick', { name: e.dataset.n }); },
   react(e) { emit('react', { e: e.dataset.e }); },
